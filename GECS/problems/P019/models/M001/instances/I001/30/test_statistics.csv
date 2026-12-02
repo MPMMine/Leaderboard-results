@@ -1,0 +1,2370 @@
+id,actual_class,algorithm_error,predicted_class,true_positive,false_positive,true_negative,false_negative,evaluation_error,used_params,unused_params,used_vars,unused_vars,CompressionRatio,parameter_count,variable_count,normalized_constraint_count,normalized_constraint_size,objective_count,JaccardIndex,solution_count,fold,train_solutions,train_non_solutions,hostname,cpu,mpmmine_dataset_version,mpmmine_library_version,minizinc_version,solver,solver_version,discovery_time,test_time
+MPMMine-P019M001I001S00039,True,,True,True,False,False,False,,"['DEPT', 'CITY', 'max_dept', 'benefits', 'comm_quantity', 'comm_cost']",[],['loc'],[],0.04536082474226804,6.0,1.0,1.0,44.0,0.0,0.6956521739130435,243.0,1,30,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,1187.8466559580993,22.561066108057275
+MPMMine-P019M001I001S00018,True,,True,True,False,False,False,,"['DEPT', 'CITY', 'max_dept', 'benefits', 'comm_quantity', 'comm_cost']",[],['loc'],[],0.04536082474226804,6.0,1.0,1.0,44.0,0.0,0.6956521739130435,243.0,1,30,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,1187.8466559580993,22.561066108057275
+MPMMine-P019M001I001S00003,True,,True,True,False,False,False,,"['DEPT', 'CITY', 'max_dept', 'benefits', 'comm_quantity', 'comm_cost']",[],['loc'],[],0.04536082474226804,6.0,1.0,1.0,44.0,0.0,0.6956521739130435,243.0,1,30,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,1187.8466559580993,22.561066108057275
+MPMMine-P019M001I001S00015,True,,True,True,False,False,False,,"['DEPT', 'CITY', 'max_dept', 'benefits', 'comm_quantity', 'comm_cost']",[],['loc'],[],0.04536082474226804,6.0,1.0,1.0,44.0,0.0,0.6956521739130435,243.0,1,30,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,1187.8466559580993,22.561066108057275
+MPMMine-P019M001I001S00077,True,,True,True,False,False,False,,"['DEPT', 'CITY', 'max_dept', 'benefits', 'comm_quantity', 'comm_cost']",[],['loc'],[],0.04536082474226804,6.0,1.0,1.0,44.0,0.0,0.6956521739130435,243.0,1,30,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,1187.8466559580993,22.561066108057275
+MPMMine-P019M001I001S00042,True,,True,True,False,False,False,,"['DEPT', 'CITY', 'max_dept', 'benefits', 'comm_quantity', 'comm_cost']",[],['loc'],[],0.04536082474226804,6.0,1.0,1.0,44.0,0.0,0.6956521739130435,243.0,1,30,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,1187.8466559580993,22.561066108057275
+MPMMine-P019M001I001S00062,True,,True,True,False,False,False,,"['DEPT', 'CITY', 'max_dept', 'benefits', 'comm_quantity', 'comm_cost']",[],['loc'],[],0.04536082474226804,6.0,1.0,1.0,44.0,0.0,0.6956521739130435,243.0,1,30,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,1187.8466559580993,22.561066108057275
+MPMMine-P019M001I001S00073,True,,True,True,False,False,False,,"['DEPT', 'CITY', 'max_dept', 'benefits', 'comm_quantity', 'comm_cost']",[],['loc'],[],0.04536082474226804,6.0,1.0,1.0,44.0,0.0,0.6956521739130435,243.0,1,30,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,1187.8466559580993,22.561066108057275
+MPMMine-P019M001I001S00064,True,,True,True,False,False,False,,"['DEPT', 'CITY', 'max_dept', 'benefits', 'comm_quantity', 'comm_cost']",[],['loc'],[],0.04536082474226804,6.0,1.0,1.0,44.0,0.0,0.6956521739130435,243.0,1,30,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,1187.8466559580993,22.561066108057275
+MPMMine-P019M001I001S00076,True,,True,True,False,False,False,,"['DEPT', 'CITY', 'max_dept', 'benefits', 'comm_quantity', 'comm_cost']",[],['loc'],[],0.04536082474226804,6.0,1.0,1.0,44.0,0.0,0.6956521739130435,243.0,1,30,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,1187.8466559580993,22.561066108057275
+MPMMine-P019M001I001S00055,True,,True,True,False,False,False,,"['DEPT', 'CITY', 'max_dept', 'benefits', 'comm_quantity', 'comm_cost']",[],['loc'],[],0.04536082474226804,6.0,1.0,1.0,44.0,0.0,0.6956521739130435,243.0,1,30,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,1187.8466559580993,22.561066108057275
+MPMMine-P019M001I001S00021,True,,True,True,False,False,False,,"['DEPT', 'CITY', 'max_dept', 'benefits', 'comm_quantity', 'comm_cost']",[],['loc'],[],0.04536082474226804,6.0,1.0,1.0,44.0,0.0,0.6956521739130435,243.0,1,30,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,1187.8466559580993,22.561066108057275
+MPMMine-P019M001I001S00051,True,,True,True,False,False,False,,"['DEPT', 'CITY', 'max_dept', 'benefits', 'comm_quantity', 'comm_cost']",[],['loc'],[],0.04536082474226804,6.0,1.0,1.0,44.0,0.0,0.6956521739130435,243.0,1,30,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,1187.8466559580993,22.561066108057275
+MPMMine-P019M001I001S00047,True,,True,True,False,False,False,,"['DEPT', 'CITY', 'max_dept', 'benefits', 'comm_quantity', 'comm_cost']",[],['loc'],[],0.04536082474226804,6.0,1.0,1.0,44.0,0.0,0.6956521739130435,243.0,1,30,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,1187.8466559580993,22.561066108057275
+MPMMine-P019M001I001S00007,True,,True,True,False,False,False,,"['DEPT', 'CITY', 'max_dept', 'benefits', 'comm_quantity', 'comm_cost']",[],['loc'],[],0.04536082474226804,6.0,1.0,1.0,44.0,0.0,0.6956521739130435,243.0,1,30,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,1187.8466559580993,22.561066108057275
+MPMMine-P019M001I001S00060,True,,True,True,False,False,False,,"['DEPT', 'CITY', 'max_dept', 'benefits', 'comm_quantity', 'comm_cost']",[],['loc'],[],0.04536082474226804,6.0,1.0,1.0,44.0,0.0,0.6956521739130435,243.0,1,30,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,1187.8466559580993,22.561066108057275
+MPMMine-P019M001I001N00015,False,,True,False,True,False,False,,"['DEPT', 'CITY', 'max_dept', 'benefits', 'comm_quantity', 'comm_cost']",[],['loc'],[],0.04536082474226804,6.0,1.0,1.0,44.0,0.0,0.6956521739130435,243.0,1,30,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,1187.8466559580993,22.561066108057275
+MPMMine-P019M001I001N00021,False,,True,False,True,False,False,,"['DEPT', 'CITY', 'max_dept', 'benefits', 'comm_quantity', 'comm_cost']",[],['loc'],[],0.04536082474226804,6.0,1.0,1.0,44.0,0.0,0.6956521739130435,243.0,1,30,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,1187.8466559580993,22.561066108057275
+MPMMine-P019M001I001N00011,False,,True,False,True,False,False,,"['DEPT', 'CITY', 'max_dept', 'benefits', 'comm_quantity', 'comm_cost']",[],['loc'],[],0.04536082474226804,6.0,1.0,1.0,44.0,0.0,0.6956521739130435,243.0,1,30,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,1187.8466559580993,22.561066108057275
+MPMMine-P019M001I001N00007,False,,True,False,True,False,False,,"['DEPT', 'CITY', 'max_dept', 'benefits', 'comm_quantity', 'comm_cost']",[],['loc'],[],0.04536082474226804,6.0,1.0,1.0,44.0,0.0,0.6956521739130435,243.0,1,30,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,1187.8466559580993,22.561066108057275
+MPMMine-P019M001I001N00029,False,,True,False,True,False,False,,"['DEPT', 'CITY', 'max_dept', 'benefits', 'comm_quantity', 'comm_cost']",[],['loc'],[],0.04536082474226804,6.0,1.0,1.0,44.0,0.0,0.6956521739130435,243.0,1,30,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,1187.8466559580993,22.561066108057275
+MPMMine-P019M001I001N00020,False,,True,False,True,False,False,,"['DEPT', 'CITY', 'max_dept', 'benefits', 'comm_quantity', 'comm_cost']",[],['loc'],[],0.04536082474226804,6.0,1.0,1.0,44.0,0.0,0.6956521739130435,243.0,1,30,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,1187.8466559580993,22.561066108057275
+MPMMine-P019M001I001N00008,False,,True,False,True,False,False,,"['DEPT', 'CITY', 'max_dept', 'benefits', 'comm_quantity', 'comm_cost']",[],['loc'],[],0.04536082474226804,6.0,1.0,1.0,44.0,0.0,0.6956521739130435,243.0,1,30,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,1187.8466559580993,22.561066108057275
+MPMMine-P019M001I001S00001,True,,True,True,False,False,False,,"['DEPT', 'CITY', 'max_dept', 'benefits', 'comm_quantity', 'comm_cost']",[],['loc'],[],0.04536082474226804,6.0,1.0,1.0,44.0,0.0,0.6956521739130435,243.0,2,30,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,1149.0531394020654,20.415417497046292
+MPMMine-P019M001I001S00060,True,,True,True,False,False,False,,"['DEPT', 'CITY', 'max_dept', 'benefits', 'comm_quantity', 'comm_cost']",[],['loc'],[],0.04536082474226804,6.0,1.0,1.0,44.0,0.0,0.6956521739130435,243.0,2,30,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,1149.0531394020654,20.415417497046292
+MPMMine-P019M001I001S00077,True,,True,True,False,False,False,,"['DEPT', 'CITY', 'max_dept', 'benefits', 'comm_quantity', 'comm_cost']",[],['loc'],[],0.04536082474226804,6.0,1.0,1.0,44.0,0.0,0.6956521739130435,243.0,2,30,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,1149.0531394020654,20.415417497046292
+MPMMine-P019M001I001S00039,True,,True,True,False,False,False,,"['DEPT', 'CITY', 'max_dept', 'benefits', 'comm_quantity', 'comm_cost']",[],['loc'],[],0.04536082474226804,6.0,1.0,1.0,44.0,0.0,0.6956521739130435,243.0,2,30,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,1149.0531394020654,20.415417497046292
+MPMMine-P019M001I001S00016,True,,True,True,False,False,False,,"['DEPT', 'CITY', 'max_dept', 'benefits', 'comm_quantity', 'comm_cost']",[],['loc'],[],0.04536082474226804,6.0,1.0,1.0,44.0,0.0,0.6956521739130435,243.0,2,30,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,1149.0531394020654,20.415417497046292
+MPMMine-P019M001I001S00007,True,,True,True,False,False,False,,"['DEPT', 'CITY', 'max_dept', 'benefits', 'comm_quantity', 'comm_cost']",[],['loc'],[],0.04536082474226804,6.0,1.0,1.0,44.0,0.0,0.6956521739130435,243.0,2,30,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,1149.0531394020654,20.415417497046292
+MPMMine-P019M001I001S00033,True,,True,True,False,False,False,,"['DEPT', 'CITY', 'max_dept', 'benefits', 'comm_quantity', 'comm_cost']",[],['loc'],[],0.04536082474226804,6.0,1.0,1.0,44.0,0.0,0.6956521739130435,243.0,2,30,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,1149.0531394020654,20.415417497046292
+MPMMine-P019M001I001S00057,True,,True,True,False,False,False,,"['DEPT', 'CITY', 'max_dept', 'benefits', 'comm_quantity', 'comm_cost']",[],['loc'],[],0.04536082474226804,6.0,1.0,1.0,44.0,0.0,0.6956521739130435,243.0,2,30,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,1149.0531394020654,20.415417497046292
+MPMMine-P019M001I001S00011,True,,True,True,False,False,False,,"['DEPT', 'CITY', 'max_dept', 'benefits', 'comm_quantity', 'comm_cost']",[],['loc'],[],0.04536082474226804,6.0,1.0,1.0,44.0,0.0,0.6956521739130435,243.0,2,30,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,1149.0531394020654,20.415417497046292
+MPMMine-P019M001I001S00048,True,,True,True,False,False,False,,"['DEPT', 'CITY', 'max_dept', 'benefits', 'comm_quantity', 'comm_cost']",[],['loc'],[],0.04536082474226804,6.0,1.0,1.0,44.0,0.0,0.6956521739130435,243.0,2,30,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,1149.0531394020654,20.415417497046292
+MPMMine-P019M001I001S00023,True,,True,True,False,False,False,,"['DEPT', 'CITY', 'max_dept', 'benefits', 'comm_quantity', 'comm_cost']",[],['loc'],[],0.04536082474226804,6.0,1.0,1.0,44.0,0.0,0.6956521739130435,243.0,2,30,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,1149.0531394020654,20.415417497046292
+MPMMine-P019M001I001S00042,True,,True,True,False,False,False,,"['DEPT', 'CITY', 'max_dept', 'benefits', 'comm_quantity', 'comm_cost']",[],['loc'],[],0.04536082474226804,6.0,1.0,1.0,44.0,0.0,0.6956521739130435,243.0,2,30,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,1149.0531394020654,20.415417497046292
+MPMMine-P019M001I001S00050,True,,True,True,False,False,False,,"['DEPT', 'CITY', 'max_dept', 'benefits', 'comm_quantity', 'comm_cost']",[],['loc'],[],0.04536082474226804,6.0,1.0,1.0,44.0,0.0,0.6956521739130435,243.0,2,30,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,1149.0531394020654,20.415417497046292
+MPMMine-P019M001I001S00040,True,,True,True,False,False,False,,"['DEPT', 'CITY', 'max_dept', 'benefits', 'comm_quantity', 'comm_cost']",[],['loc'],[],0.04536082474226804,6.0,1.0,1.0,44.0,0.0,0.6956521739130435,243.0,2,30,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,1149.0531394020654,20.415417497046292
+MPMMine-P019M001I001S00031,True,,True,True,False,False,False,,"['DEPT', 'CITY', 'max_dept', 'benefits', 'comm_quantity', 'comm_cost']",[],['loc'],[],0.04536082474226804,6.0,1.0,1.0,44.0,0.0,0.6956521739130435,243.0,2,30,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,1149.0531394020654,20.415417497046292
+MPMMine-P019M001I001S00002,True,,True,True,False,False,False,,"['DEPT', 'CITY', 'max_dept', 'benefits', 'comm_quantity', 'comm_cost']",[],['loc'],[],0.04536082474226804,6.0,1.0,1.0,44.0,0.0,0.6956521739130435,243.0,2,30,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,1149.0531394020654,20.415417497046292
+MPMMine-P019M001I001N00017,False,,True,False,True,False,False,,"['DEPT', 'CITY', 'max_dept', 'benefits', 'comm_quantity', 'comm_cost']",[],['loc'],[],0.04536082474226804,6.0,1.0,1.0,44.0,0.0,0.6956521739130435,243.0,2,30,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,1149.0531394020654,20.415417497046292
+MPMMine-P019M001I001N00024,False,,True,False,True,False,False,,"['DEPT', 'CITY', 'max_dept', 'benefits', 'comm_quantity', 'comm_cost']",[],['loc'],[],0.04536082474226804,6.0,1.0,1.0,44.0,0.0,0.6956521739130435,243.0,2,30,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,1149.0531394020654,20.415417497046292
+MPMMine-P019M001I001N00006,False,,True,False,True,False,False,,"['DEPT', 'CITY', 'max_dept', 'benefits', 'comm_quantity', 'comm_cost']",[],['loc'],[],0.04536082474226804,6.0,1.0,1.0,44.0,0.0,0.6956521739130435,243.0,2,30,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,1149.0531394020654,20.415417497046292
+MPMMine-P019M001I001N00011,False,,True,False,True,False,False,,"['DEPT', 'CITY', 'max_dept', 'benefits', 'comm_quantity', 'comm_cost']",[],['loc'],[],0.04536082474226804,6.0,1.0,1.0,44.0,0.0,0.6956521739130435,243.0,2,30,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,1149.0531394020654,20.415417497046292
+MPMMine-P019M001I001N00031,False,,True,False,True,False,False,,"['DEPT', 'CITY', 'max_dept', 'benefits', 'comm_quantity', 'comm_cost']",[],['loc'],[],0.04536082474226804,6.0,1.0,1.0,44.0,0.0,0.6956521739130435,243.0,2,30,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,1149.0531394020654,20.415417497046292
+MPMMine-P019M001I001N00023,False,,True,False,True,False,False,,"['DEPT', 'CITY', 'max_dept', 'benefits', 'comm_quantity', 'comm_cost']",[],['loc'],[],0.04536082474226804,6.0,1.0,1.0,44.0,0.0,0.6956521739130435,243.0,2,30,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,1149.0531394020654,20.415417497046292
+MPMMine-P019M001I001N00004,False,,True,False,True,False,False,,"['DEPT', 'CITY', 'max_dept', 'benefits', 'comm_quantity', 'comm_cost']",[],['loc'],[],0.04536082474226804,6.0,1.0,1.0,44.0,0.0,0.6956521739130435,243.0,2,30,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,1149.0531394020654,20.415417497046292
+MPMMine-P019M001I001S00048,True,,True,True,False,False,False,,"['DEPT', 'CITY', 'max_dept', 'benefits', 'comm_quantity', 'comm_cost']",[],['loc'],[],0.04536082474226804,6.0,1.0,1.0,44.0,0.0,0.6956521739130435,243.0,3,30,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,1122.2683058800176,20.063902967143804
+MPMMine-P019M001I001S00039,True,,True,True,False,False,False,,"['DEPT', 'CITY', 'max_dept', 'benefits', 'comm_quantity', 'comm_cost']",[],['loc'],[],0.04536082474226804,6.0,1.0,1.0,44.0,0.0,0.6956521739130435,243.0,3,30,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,1122.2683058800176,20.063902967143804
+MPMMine-P019M001I001S00052,True,,True,True,False,False,False,,"['DEPT', 'CITY', 'max_dept', 'benefits', 'comm_quantity', 'comm_cost']",[],['loc'],[],0.04536082474226804,6.0,1.0,1.0,44.0,0.0,0.6956521739130435,243.0,3,30,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,1122.2683058800176,20.063902967143804
+MPMMine-P019M001I001S00029,True,,True,True,False,False,False,,"['DEPT', 'CITY', 'max_dept', 'benefits', 'comm_quantity', 'comm_cost']",[],['loc'],[],0.04536082474226804,6.0,1.0,1.0,44.0,0.0,0.6956521739130435,243.0,3,30,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,1122.2683058800176,20.063902967143804
+MPMMine-P019M001I001S00034,True,,True,True,False,False,False,,"['DEPT', 'CITY', 'max_dept', 'benefits', 'comm_quantity', 'comm_cost']",[],['loc'],[],0.04536082474226804,6.0,1.0,1.0,44.0,0.0,0.6956521739130435,243.0,3,30,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,1122.2683058800176,20.063902967143804
+MPMMine-P019M001I001S00078,True,,True,True,False,False,False,,"['DEPT', 'CITY', 'max_dept', 'benefits', 'comm_quantity', 'comm_cost']",[],['loc'],[],0.04536082474226804,6.0,1.0,1.0,44.0,0.0,0.6956521739130435,243.0,3,30,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,1122.2683058800176,20.063902967143804
+MPMMine-P019M001I001S00057,True,,True,True,False,False,False,,"['DEPT', 'CITY', 'max_dept', 'benefits', 'comm_quantity', 'comm_cost']",[],['loc'],[],0.04536082474226804,6.0,1.0,1.0,44.0,0.0,0.6956521739130435,243.0,3,30,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,1122.2683058800176,20.063902967143804
+MPMMine-P019M001I001S00016,True,,True,True,False,False,False,,"['DEPT', 'CITY', 'max_dept', 'benefits', 'comm_quantity', 'comm_cost']",[],['loc'],[],0.04536082474226804,6.0,1.0,1.0,44.0,0.0,0.6956521739130435,243.0,3,30,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,1122.2683058800176,20.063902967143804
+MPMMine-P019M001I001S00010,True,,True,True,False,False,False,,"['DEPT', 'CITY', 'max_dept', 'benefits', 'comm_quantity', 'comm_cost']",[],['loc'],[],0.04536082474226804,6.0,1.0,1.0,44.0,0.0,0.6956521739130435,243.0,3,30,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,1122.2683058800176,20.063902967143804
+MPMMine-P019M001I001S00023,True,,True,True,False,False,False,,"['DEPT', 'CITY', 'max_dept', 'benefits', 'comm_quantity', 'comm_cost']",[],['loc'],[],0.04536082474226804,6.0,1.0,1.0,44.0,0.0,0.6956521739130435,243.0,3,30,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,1122.2683058800176,20.063902967143804
+MPMMine-P019M001I001S00062,True,,True,True,False,False,False,,"['DEPT', 'CITY', 'max_dept', 'benefits', 'comm_quantity', 'comm_cost']",[],['loc'],[],0.04536082474226804,6.0,1.0,1.0,44.0,0.0,0.6956521739130435,243.0,3,30,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,1122.2683058800176,20.063902967143804
+MPMMine-P019M001I001S00069,True,,True,True,False,False,False,,"['DEPT', 'CITY', 'max_dept', 'benefits', 'comm_quantity', 'comm_cost']",[],['loc'],[],0.04536082474226804,6.0,1.0,1.0,44.0,0.0,0.6956521739130435,243.0,3,30,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,1122.2683058800176,20.063902967143804
+MPMMine-P019M001I001S00033,True,,True,True,False,False,False,,"['DEPT', 'CITY', 'max_dept', 'benefits', 'comm_quantity', 'comm_cost']",[],['loc'],[],0.04536082474226804,6.0,1.0,1.0,44.0,0.0,0.6956521739130435,243.0,3,30,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,1122.2683058800176,20.063902967143804
+MPMMine-P019M001I001S00047,True,,True,True,False,False,False,,"['DEPT', 'CITY', 'max_dept', 'benefits', 'comm_quantity', 'comm_cost']",[],['loc'],[],0.04536082474226804,6.0,1.0,1.0,44.0,0.0,0.6956521739130435,243.0,3,30,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,1122.2683058800176,20.063902967143804
+MPMMine-P019M001I001S00077,True,,True,True,False,False,False,,"['DEPT', 'CITY', 'max_dept', 'benefits', 'comm_quantity', 'comm_cost']",[],['loc'],[],0.04536082474226804,6.0,1.0,1.0,44.0,0.0,0.6956521739130435,243.0,3,30,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,1122.2683058800176,20.063902967143804
+MPMMine-P019M001I001S00068,True,,True,True,False,False,False,,"['DEPT', 'CITY', 'max_dept', 'benefits', 'comm_quantity', 'comm_cost']",[],['loc'],[],0.04536082474226804,6.0,1.0,1.0,44.0,0.0,0.6956521739130435,243.0,3,30,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,1122.2683058800176,20.063902967143804
+MPMMine-P019M001I001N00026,False,,True,False,True,False,False,,"['DEPT', 'CITY', 'max_dept', 'benefits', 'comm_quantity', 'comm_cost']",[],['loc'],[],0.04536082474226804,6.0,1.0,1.0,44.0,0.0,0.6956521739130435,243.0,3,30,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,1122.2683058800176,20.063902967143804
+MPMMine-P019M001I001N00023,False,,True,False,True,False,False,,"['DEPT', 'CITY', 'max_dept', 'benefits', 'comm_quantity', 'comm_cost']",[],['loc'],[],0.04536082474226804,6.0,1.0,1.0,44.0,0.0,0.6956521739130435,243.0,3,30,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,1122.2683058800176,20.063902967143804
+MPMMine-P019M001I001N00005,False,,True,False,True,False,False,,"['DEPT', 'CITY', 'max_dept', 'benefits', 'comm_quantity', 'comm_cost']",[],['loc'],[],0.04536082474226804,6.0,1.0,1.0,44.0,0.0,0.6956521739130435,243.0,3,30,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,1122.2683058800176,20.063902967143804
+MPMMine-P019M001I001N00021,False,,True,False,True,False,False,,"['DEPT', 'CITY', 'max_dept', 'benefits', 'comm_quantity', 'comm_cost']",[],['loc'],[],0.04536082474226804,6.0,1.0,1.0,44.0,0.0,0.6956521739130435,243.0,3,30,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,1122.2683058800176,20.063902967143804
+MPMMine-P019M001I001N00029,False,,True,False,True,False,False,,"['DEPT', 'CITY', 'max_dept', 'benefits', 'comm_quantity', 'comm_cost']",[],['loc'],[],0.04536082474226804,6.0,1.0,1.0,44.0,0.0,0.6956521739130435,243.0,3,30,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,1122.2683058800176,20.063902967143804
+MPMMine-P019M001I001N00031,False,,True,False,True,False,False,,"['DEPT', 'CITY', 'max_dept', 'benefits', 'comm_quantity', 'comm_cost']",[],['loc'],[],0.04536082474226804,6.0,1.0,1.0,44.0,0.0,0.6956521739130435,243.0,3,30,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,1122.2683058800176,20.063902967143804
+MPMMine-P019M001I001N00028,False,,True,False,True,False,False,,"['DEPT', 'CITY', 'max_dept', 'benefits', 'comm_quantity', 'comm_cost']",[],['loc'],[],0.04536082474226804,6.0,1.0,1.0,44.0,0.0,0.6956521739130435,243.0,3,30,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,1122.2683058800176,20.063902967143804
+MPMMine-P019M001I001S00076,True,,True,True,False,False,False,,"['DEPT', 'CITY', 'max_dept', 'benefits', 'comm_quantity', 'comm_cost']",[],['loc'],[],0.04536082474226804,6.0,1.0,1.0,44.0,0.0,0.6956521739130435,243.0,4,30,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,1151.2676131888293,19.325878320029005
+MPMMine-P019M001I001S00072,True,,True,True,False,False,False,,"['DEPT', 'CITY', 'max_dept', 'benefits', 'comm_quantity', 'comm_cost']",[],['loc'],[],0.04536082474226804,6.0,1.0,1.0,44.0,0.0,0.6956521739130435,243.0,4,30,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,1151.2676131888293,19.325878320029005
+MPMMine-P019M001I001S00008,True,,True,True,False,False,False,,"['DEPT', 'CITY', 'max_dept', 'benefits', 'comm_quantity', 'comm_cost']",[],['loc'],[],0.04536082474226804,6.0,1.0,1.0,44.0,0.0,0.6956521739130435,243.0,4,30,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,1151.2676131888293,19.325878320029005
+MPMMine-P019M001I001S00016,True,,True,True,False,False,False,,"['DEPT', 'CITY', 'max_dept', 'benefits', 'comm_quantity', 'comm_cost']",[],['loc'],[],0.04536082474226804,6.0,1.0,1.0,44.0,0.0,0.6956521739130435,243.0,4,30,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,1151.2676131888293,19.325878320029005
+MPMMine-P019M001I001S00075,True,,True,True,False,False,False,,"['DEPT', 'CITY', 'max_dept', 'benefits', 'comm_quantity', 'comm_cost']",[],['loc'],[],0.04536082474226804,6.0,1.0,1.0,44.0,0.0,0.6956521739130435,243.0,4,30,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,1151.2676131888293,19.325878320029005
+MPMMine-P019M001I001S00060,True,,True,True,False,False,False,,"['DEPT', 'CITY', 'max_dept', 'benefits', 'comm_quantity', 'comm_cost']",[],['loc'],[],0.04536082474226804,6.0,1.0,1.0,44.0,0.0,0.6956521739130435,243.0,4,30,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,1151.2676131888293,19.325878320029005
+MPMMine-P019M001I001S00071,True,,True,True,False,False,False,,"['DEPT', 'CITY', 'max_dept', 'benefits', 'comm_quantity', 'comm_cost']",[],['loc'],[],0.04536082474226804,6.0,1.0,1.0,44.0,0.0,0.6956521739130435,243.0,4,30,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,1151.2676131888293,19.325878320029005
+MPMMine-P019M001I001S00050,True,,True,True,False,False,False,,"['DEPT', 'CITY', 'max_dept', 'benefits', 'comm_quantity', 'comm_cost']",[],['loc'],[],0.04536082474226804,6.0,1.0,1.0,44.0,0.0,0.6956521739130435,243.0,4,30,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,1151.2676131888293,19.325878320029005
+MPMMine-P019M001I001S00028,True,,True,True,False,False,False,,"['DEPT', 'CITY', 'max_dept', 'benefits', 'comm_quantity', 'comm_cost']",[],['loc'],[],0.04536082474226804,6.0,1.0,1.0,44.0,0.0,0.6956521739130435,243.0,4,30,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,1151.2676131888293,19.325878320029005
+MPMMine-P019M001I001S00074,True,,True,True,False,False,False,,"['DEPT', 'CITY', 'max_dept', 'benefits', 'comm_quantity', 'comm_cost']",[],['loc'],[],0.04536082474226804,6.0,1.0,1.0,44.0,0.0,0.6956521739130435,243.0,4,30,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,1151.2676131888293,19.325878320029005
+MPMMine-P019M001I001S00058,True,,True,True,False,False,False,,"['DEPT', 'CITY', 'max_dept', 'benefits', 'comm_quantity', 'comm_cost']",[],['loc'],[],0.04536082474226804,6.0,1.0,1.0,44.0,0.0,0.6956521739130435,243.0,4,30,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,1151.2676131888293,19.325878320029005
+MPMMine-P019M001I001S00057,True,,True,True,False,False,False,,"['DEPT', 'CITY', 'max_dept', 'benefits', 'comm_quantity', 'comm_cost']",[],['loc'],[],0.04536082474226804,6.0,1.0,1.0,44.0,0.0,0.6956521739130435,243.0,4,30,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,1151.2676131888293,19.325878320029005
+MPMMine-P019M001I001S00012,True,,True,True,False,False,False,,"['DEPT', 'CITY', 'max_dept', 'benefits', 'comm_quantity', 'comm_cost']",[],['loc'],[],0.04536082474226804,6.0,1.0,1.0,44.0,0.0,0.6956521739130435,243.0,4,30,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,1151.2676131888293,19.325878320029005
+MPMMine-P019M001I001S00080,True,,True,True,False,False,False,,"['DEPT', 'CITY', 'max_dept', 'benefits', 'comm_quantity', 'comm_cost']",[],['loc'],[],0.04536082474226804,6.0,1.0,1.0,44.0,0.0,0.6956521739130435,243.0,4,30,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,1151.2676131888293,19.325878320029005
+MPMMine-P019M001I001S00036,True,,True,True,False,False,False,,"['DEPT', 'CITY', 'max_dept', 'benefits', 'comm_quantity', 'comm_cost']",[],['loc'],[],0.04536082474226804,6.0,1.0,1.0,44.0,0.0,0.6956521739130435,243.0,4,30,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,1151.2676131888293,19.325878320029005
+MPMMine-P019M001I001S00024,True,,True,True,False,False,False,,"['DEPT', 'CITY', 'max_dept', 'benefits', 'comm_quantity', 'comm_cost']",[],['loc'],[],0.04536082474226804,6.0,1.0,1.0,44.0,0.0,0.6956521739130435,243.0,4,30,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,1151.2676131888293,19.325878320029005
+MPMMine-P019M001I001N00025,False,,True,False,True,False,False,,"['DEPT', 'CITY', 'max_dept', 'benefits', 'comm_quantity', 'comm_cost']",[],['loc'],[],0.04536082474226804,6.0,1.0,1.0,44.0,0.0,0.6956521739130435,243.0,4,30,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,1151.2676131888293,19.325878320029005
+MPMMine-P019M001I001N00024,False,,True,False,True,False,False,,"['DEPT', 'CITY', 'max_dept', 'benefits', 'comm_quantity', 'comm_cost']",[],['loc'],[],0.04536082474226804,6.0,1.0,1.0,44.0,0.0,0.6956521739130435,243.0,4,30,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,1151.2676131888293,19.325878320029005
+MPMMine-P019M001I001N00028,False,,True,False,True,False,False,,"['DEPT', 'CITY', 'max_dept', 'benefits', 'comm_quantity', 'comm_cost']",[],['loc'],[],0.04536082474226804,6.0,1.0,1.0,44.0,0.0,0.6956521739130435,243.0,4,30,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,1151.2676131888293,19.325878320029005
+MPMMine-P019M001I001N00031,False,,True,False,True,False,False,,"['DEPT', 'CITY', 'max_dept', 'benefits', 'comm_quantity', 'comm_cost']",[],['loc'],[],0.04536082474226804,6.0,1.0,1.0,44.0,0.0,0.6956521739130435,243.0,4,30,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,1151.2676131888293,19.325878320029005
+MPMMine-P019M001I001N00006,False,,True,False,True,False,False,,"['DEPT', 'CITY', 'max_dept', 'benefits', 'comm_quantity', 'comm_cost']",[],['loc'],[],0.04536082474226804,6.0,1.0,1.0,44.0,0.0,0.6956521739130435,243.0,4,30,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,1151.2676131888293,19.325878320029005
+MPMMine-P019M001I001N00001,False,,True,False,True,False,False,,"['DEPT', 'CITY', 'max_dept', 'benefits', 'comm_quantity', 'comm_cost']",[],['loc'],[],0.04536082474226804,6.0,1.0,1.0,44.0,0.0,0.6956521739130435,243.0,4,30,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,1151.2676131888293,19.325878320029005
+MPMMine-P019M001I001N00017,False,,True,False,True,False,False,,"['DEPT', 'CITY', 'max_dept', 'benefits', 'comm_quantity', 'comm_cost']",[],['loc'],[],0.04536082474226804,6.0,1.0,1.0,44.0,0.0,0.6956521739130435,243.0,4,30,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,1151.2676131888293,19.325878320029005
+MPMMine-P019M001I001S00013,True,"GECS timed out after 1200 seconds.
+
+Start:	 2026-11-29 19:17:38.009628 
+
+Set parameter Username
+Set parameter LicenseID to value 2858191
+Academic license - for non-commercial use only - expires 2027-08-28
+Set parameter LogToConsole to value 0
+
+Progress: 0/30
+Progress: 1/30
+Progress: 2/30
+Progress: 3/30
+Progress: 4/30
+Progress: 5/30
+Progress: 6/30
+Progress: 7/30
+Progress: 8/30
+Progress: 9/30
+Progress: 10/30
+Progress: 11/30
+Progress: 12/30
+Progress: 13/30
+Progress: 14/30
+Progress: 15/30
+Progress: 16/30
+Progress: 17/30
+Progress: 18/30
+Progress: 19/30
+Progress: 20/30
+Progress: 21/30
+Progress: 22/30
+Progress: 23/30
+Progress: 24/30
+Progress: 25/30
+Progress: 26/30
+Progress: 27/30
+Progress: 28/30
+Progress: 29/30
+Progress: 0/1
+Progress: 0/1
+Progress...rogress: 4/30
+Progress: 5/30
+Progress: 6/30
+Progress: 7/30
+Progress: 8/30
+Progress: 9/30
+Progress: 10/30
+Progress: 11/30
+Progress: 12/30
+Progress: 13/30
+Progress: 14/30
+Progress: 15/30
+Progress: 16/30
+Progress: 17/30
+Progress: 18/30
+Progress: 19/30
+Progress: 20/30
+Progress: 21/30
+Progress: 22/30
+Progress: 23/30
+Progress: 24/30
+Progress: 25/30
+Progress: 26/30
+Progress: 27/30
+Progress: 28/30budget exceeded
+
+Progress: 0/30
+Progress: 1/30
+Progress: 2/30
+Progress: 3/30
+Progress: 4/30
+Progress: 5/30
+Progress: 6/30
+Progress: 7/30
+Progress: 8/30
+Progress: 9/30
+Progress: 10/30
+Progress: 11/30
+Progress: 12/30
+Progress: 13/30
+Progress: 14/30
+Progress: 15/30
+Progress: 16/30
+Progress: 17/30
+Progress: 18/30
+Progress: 19/30
+Progress: 20/30
+Progress: 21/30",,,,,,,,,,,,,,,,,,,5,30,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,1369649.519055508,0.0
+MPMMine-P019M001I001S00018,True,"GECS timed out after 1200 seconds.
+
+Start:	 2026-11-29 19:17:38.009628 
+
+Set parameter Username
+Set parameter LicenseID to value 2858191
+Academic license - for non-commercial use only - expires 2027-08-28
+Set parameter LogToConsole to value 0
+
+Progress: 0/30
+Progress: 1/30
+Progress: 2/30
+Progress: 3/30
+Progress: 4/30
+Progress: 5/30
+Progress: 6/30
+Progress: 7/30
+Progress: 8/30
+Progress: 9/30
+Progress: 10/30
+Progress: 11/30
+Progress: 12/30
+Progress: 13/30
+Progress: 14/30
+Progress: 15/30
+Progress: 16/30
+Progress: 17/30
+Progress: 18/30
+Progress: 19/30
+Progress: 20/30
+Progress: 21/30
+Progress: 22/30
+Progress: 23/30
+Progress: 24/30
+Progress: 25/30
+Progress: 26/30
+Progress: 27/30
+Progress: 28/30
+Progress: 29/30
+Progress: 0/1
+Progress: 0/1
+Progress...rogress: 4/30
+Progress: 5/30
+Progress: 6/30
+Progress: 7/30
+Progress: 8/30
+Progress: 9/30
+Progress: 10/30
+Progress: 11/30
+Progress: 12/30
+Progress: 13/30
+Progress: 14/30
+Progress: 15/30
+Progress: 16/30
+Progress: 17/30
+Progress: 18/30
+Progress: 19/30
+Progress: 20/30
+Progress: 21/30
+Progress: 22/30
+Progress: 23/30
+Progress: 24/30
+Progress: 25/30
+Progress: 26/30
+Progress: 27/30
+Progress: 28/30budget exceeded
+
+Progress: 0/30
+Progress: 1/30
+Progress: 2/30
+Progress: 3/30
+Progress: 4/30
+Progress: 5/30
+Progress: 6/30
+Progress: 7/30
+Progress: 8/30
+Progress: 9/30
+Progress: 10/30
+Progress: 11/30
+Progress: 12/30
+Progress: 13/30
+Progress: 14/30
+Progress: 15/30
+Progress: 16/30
+Progress: 17/30
+Progress: 18/30
+Progress: 19/30
+Progress: 20/30
+Progress: 21/30",,,,,,,,,,,,,,,,,,,5,30,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,1369649.519055508,0.0
+MPMMine-P019M001I001S00077,True,"GECS timed out after 1200 seconds.
+
+Start:	 2026-11-29 19:17:38.009628 
+
+Set parameter Username
+Set parameter LicenseID to value 2858191
+Academic license - for non-commercial use only - expires 2027-08-28
+Set parameter LogToConsole to value 0
+
+Progress: 0/30
+Progress: 1/30
+Progress: 2/30
+Progress: 3/30
+Progress: 4/30
+Progress: 5/30
+Progress: 6/30
+Progress: 7/30
+Progress: 8/30
+Progress: 9/30
+Progress: 10/30
+Progress: 11/30
+Progress: 12/30
+Progress: 13/30
+Progress: 14/30
+Progress: 15/30
+Progress: 16/30
+Progress: 17/30
+Progress: 18/30
+Progress: 19/30
+Progress: 20/30
+Progress: 21/30
+Progress: 22/30
+Progress: 23/30
+Progress: 24/30
+Progress: 25/30
+Progress: 26/30
+Progress: 27/30
+Progress: 28/30
+Progress: 29/30
+Progress: 0/1
+Progress: 0/1
+Progress...rogress: 4/30
+Progress: 5/30
+Progress: 6/30
+Progress: 7/30
+Progress: 8/30
+Progress: 9/30
+Progress: 10/30
+Progress: 11/30
+Progress: 12/30
+Progress: 13/30
+Progress: 14/30
+Progress: 15/30
+Progress: 16/30
+Progress: 17/30
+Progress: 18/30
+Progress: 19/30
+Progress: 20/30
+Progress: 21/30
+Progress: 22/30
+Progress: 23/30
+Progress: 24/30
+Progress: 25/30
+Progress: 26/30
+Progress: 27/30
+Progress: 28/30budget exceeded
+
+Progress: 0/30
+Progress: 1/30
+Progress: 2/30
+Progress: 3/30
+Progress: 4/30
+Progress: 5/30
+Progress: 6/30
+Progress: 7/30
+Progress: 8/30
+Progress: 9/30
+Progress: 10/30
+Progress: 11/30
+Progress: 12/30
+Progress: 13/30
+Progress: 14/30
+Progress: 15/30
+Progress: 16/30
+Progress: 17/30
+Progress: 18/30
+Progress: 19/30
+Progress: 20/30
+Progress: 21/30",,,,,,,,,,,,,,,,,,,5,30,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,1369649.519055508,0.0
+MPMMine-P019M001I001S00041,True,"GECS timed out after 1200 seconds.
+
+Start:	 2026-11-29 19:17:38.009628 
+
+Set parameter Username
+Set parameter LicenseID to value 2858191
+Academic license - for non-commercial use only - expires 2027-08-28
+Set parameter LogToConsole to value 0
+
+Progress: 0/30
+Progress: 1/30
+Progress: 2/30
+Progress: 3/30
+Progress: 4/30
+Progress: 5/30
+Progress: 6/30
+Progress: 7/30
+Progress: 8/30
+Progress: 9/30
+Progress: 10/30
+Progress: 11/30
+Progress: 12/30
+Progress: 13/30
+Progress: 14/30
+Progress: 15/30
+Progress: 16/30
+Progress: 17/30
+Progress: 18/30
+Progress: 19/30
+Progress: 20/30
+Progress: 21/30
+Progress: 22/30
+Progress: 23/30
+Progress: 24/30
+Progress: 25/30
+Progress: 26/30
+Progress: 27/30
+Progress: 28/30
+Progress: 29/30
+Progress: 0/1
+Progress: 0/1
+Progress...rogress: 4/30
+Progress: 5/30
+Progress: 6/30
+Progress: 7/30
+Progress: 8/30
+Progress: 9/30
+Progress: 10/30
+Progress: 11/30
+Progress: 12/30
+Progress: 13/30
+Progress: 14/30
+Progress: 15/30
+Progress: 16/30
+Progress: 17/30
+Progress: 18/30
+Progress: 19/30
+Progress: 20/30
+Progress: 21/30
+Progress: 22/30
+Progress: 23/30
+Progress: 24/30
+Progress: 25/30
+Progress: 26/30
+Progress: 27/30
+Progress: 28/30budget exceeded
+
+Progress: 0/30
+Progress: 1/30
+Progress: 2/30
+Progress: 3/30
+Progress: 4/30
+Progress: 5/30
+Progress: 6/30
+Progress: 7/30
+Progress: 8/30
+Progress: 9/30
+Progress: 10/30
+Progress: 11/30
+Progress: 12/30
+Progress: 13/30
+Progress: 14/30
+Progress: 15/30
+Progress: 16/30
+Progress: 17/30
+Progress: 18/30
+Progress: 19/30
+Progress: 20/30
+Progress: 21/30",,,,,,,,,,,,,,,,,,,5,30,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,1369649.519055508,0.0
+MPMMine-P019M001I001S00040,True,"GECS timed out after 1200 seconds.
+
+Start:	 2026-11-29 19:17:38.009628 
+
+Set parameter Username
+Set parameter LicenseID to value 2858191
+Academic license - for non-commercial use only - expires 2027-08-28
+Set parameter LogToConsole to value 0
+
+Progress: 0/30
+Progress: 1/30
+Progress: 2/30
+Progress: 3/30
+Progress: 4/30
+Progress: 5/30
+Progress: 6/30
+Progress: 7/30
+Progress: 8/30
+Progress: 9/30
+Progress: 10/30
+Progress: 11/30
+Progress: 12/30
+Progress: 13/30
+Progress: 14/30
+Progress: 15/30
+Progress: 16/30
+Progress: 17/30
+Progress: 18/30
+Progress: 19/30
+Progress: 20/30
+Progress: 21/30
+Progress: 22/30
+Progress: 23/30
+Progress: 24/30
+Progress: 25/30
+Progress: 26/30
+Progress: 27/30
+Progress: 28/30
+Progress: 29/30
+Progress: 0/1
+Progress: 0/1
+Progress...rogress: 4/30
+Progress: 5/30
+Progress: 6/30
+Progress: 7/30
+Progress: 8/30
+Progress: 9/30
+Progress: 10/30
+Progress: 11/30
+Progress: 12/30
+Progress: 13/30
+Progress: 14/30
+Progress: 15/30
+Progress: 16/30
+Progress: 17/30
+Progress: 18/30
+Progress: 19/30
+Progress: 20/30
+Progress: 21/30
+Progress: 22/30
+Progress: 23/30
+Progress: 24/30
+Progress: 25/30
+Progress: 26/30
+Progress: 27/30
+Progress: 28/30budget exceeded
+
+Progress: 0/30
+Progress: 1/30
+Progress: 2/30
+Progress: 3/30
+Progress: 4/30
+Progress: 5/30
+Progress: 6/30
+Progress: 7/30
+Progress: 8/30
+Progress: 9/30
+Progress: 10/30
+Progress: 11/30
+Progress: 12/30
+Progress: 13/30
+Progress: 14/30
+Progress: 15/30
+Progress: 16/30
+Progress: 17/30
+Progress: 18/30
+Progress: 19/30
+Progress: 20/30
+Progress: 21/30",,,,,,,,,,,,,,,,,,,5,30,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,1369649.519055508,0.0
+MPMMine-P019M001I001S00017,True,"GECS timed out after 1200 seconds.
+
+Start:	 2026-11-29 19:17:38.009628 
+
+Set parameter Username
+Set parameter LicenseID to value 2858191
+Academic license - for non-commercial use only - expires 2027-08-28
+Set parameter LogToConsole to value 0
+
+Progress: 0/30
+Progress: 1/30
+Progress: 2/30
+Progress: 3/30
+Progress: 4/30
+Progress: 5/30
+Progress: 6/30
+Progress: 7/30
+Progress: 8/30
+Progress: 9/30
+Progress: 10/30
+Progress: 11/30
+Progress: 12/30
+Progress: 13/30
+Progress: 14/30
+Progress: 15/30
+Progress: 16/30
+Progress: 17/30
+Progress: 18/30
+Progress: 19/30
+Progress: 20/30
+Progress: 21/30
+Progress: 22/30
+Progress: 23/30
+Progress: 24/30
+Progress: 25/30
+Progress: 26/30
+Progress: 27/30
+Progress: 28/30
+Progress: 29/30
+Progress: 0/1
+Progress: 0/1
+Progress...rogress: 4/30
+Progress: 5/30
+Progress: 6/30
+Progress: 7/30
+Progress: 8/30
+Progress: 9/30
+Progress: 10/30
+Progress: 11/30
+Progress: 12/30
+Progress: 13/30
+Progress: 14/30
+Progress: 15/30
+Progress: 16/30
+Progress: 17/30
+Progress: 18/30
+Progress: 19/30
+Progress: 20/30
+Progress: 21/30
+Progress: 22/30
+Progress: 23/30
+Progress: 24/30
+Progress: 25/30
+Progress: 26/30
+Progress: 27/30
+Progress: 28/30budget exceeded
+
+Progress: 0/30
+Progress: 1/30
+Progress: 2/30
+Progress: 3/30
+Progress: 4/30
+Progress: 5/30
+Progress: 6/30
+Progress: 7/30
+Progress: 8/30
+Progress: 9/30
+Progress: 10/30
+Progress: 11/30
+Progress: 12/30
+Progress: 13/30
+Progress: 14/30
+Progress: 15/30
+Progress: 16/30
+Progress: 17/30
+Progress: 18/30
+Progress: 19/30
+Progress: 20/30
+Progress: 21/30",,,,,,,,,,,,,,,,,,,5,30,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,1369649.519055508,0.0
+MPMMine-P019M001I001S00008,True,"GECS timed out after 1200 seconds.
+
+Start:	 2026-11-29 19:17:38.009628 
+
+Set parameter Username
+Set parameter LicenseID to value 2858191
+Academic license - for non-commercial use only - expires 2027-08-28
+Set parameter LogToConsole to value 0
+
+Progress: 0/30
+Progress: 1/30
+Progress: 2/30
+Progress: 3/30
+Progress: 4/30
+Progress: 5/30
+Progress: 6/30
+Progress: 7/30
+Progress: 8/30
+Progress: 9/30
+Progress: 10/30
+Progress: 11/30
+Progress: 12/30
+Progress: 13/30
+Progress: 14/30
+Progress: 15/30
+Progress: 16/30
+Progress: 17/30
+Progress: 18/30
+Progress: 19/30
+Progress: 20/30
+Progress: 21/30
+Progress: 22/30
+Progress: 23/30
+Progress: 24/30
+Progress: 25/30
+Progress: 26/30
+Progress: 27/30
+Progress: 28/30
+Progress: 29/30
+Progress: 0/1
+Progress: 0/1
+Progress...rogress: 4/30
+Progress: 5/30
+Progress: 6/30
+Progress: 7/30
+Progress: 8/30
+Progress: 9/30
+Progress: 10/30
+Progress: 11/30
+Progress: 12/30
+Progress: 13/30
+Progress: 14/30
+Progress: 15/30
+Progress: 16/30
+Progress: 17/30
+Progress: 18/30
+Progress: 19/30
+Progress: 20/30
+Progress: 21/30
+Progress: 22/30
+Progress: 23/30
+Progress: 24/30
+Progress: 25/30
+Progress: 26/30
+Progress: 27/30
+Progress: 28/30budget exceeded
+
+Progress: 0/30
+Progress: 1/30
+Progress: 2/30
+Progress: 3/30
+Progress: 4/30
+Progress: 5/30
+Progress: 6/30
+Progress: 7/30
+Progress: 8/30
+Progress: 9/30
+Progress: 10/30
+Progress: 11/30
+Progress: 12/30
+Progress: 13/30
+Progress: 14/30
+Progress: 15/30
+Progress: 16/30
+Progress: 17/30
+Progress: 18/30
+Progress: 19/30
+Progress: 20/30
+Progress: 21/30",,,,,,,,,,,,,,,,,,,5,30,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,1369649.519055508,0.0
+MPMMine-P019M001I001S00057,True,"GECS timed out after 1200 seconds.
+
+Start:	 2026-11-29 19:17:38.009628 
+
+Set parameter Username
+Set parameter LicenseID to value 2858191
+Academic license - for non-commercial use only - expires 2027-08-28
+Set parameter LogToConsole to value 0
+
+Progress: 0/30
+Progress: 1/30
+Progress: 2/30
+Progress: 3/30
+Progress: 4/30
+Progress: 5/30
+Progress: 6/30
+Progress: 7/30
+Progress: 8/30
+Progress: 9/30
+Progress: 10/30
+Progress: 11/30
+Progress: 12/30
+Progress: 13/30
+Progress: 14/30
+Progress: 15/30
+Progress: 16/30
+Progress: 17/30
+Progress: 18/30
+Progress: 19/30
+Progress: 20/30
+Progress: 21/30
+Progress: 22/30
+Progress: 23/30
+Progress: 24/30
+Progress: 25/30
+Progress: 26/30
+Progress: 27/30
+Progress: 28/30
+Progress: 29/30
+Progress: 0/1
+Progress: 0/1
+Progress...rogress: 4/30
+Progress: 5/30
+Progress: 6/30
+Progress: 7/30
+Progress: 8/30
+Progress: 9/30
+Progress: 10/30
+Progress: 11/30
+Progress: 12/30
+Progress: 13/30
+Progress: 14/30
+Progress: 15/30
+Progress: 16/30
+Progress: 17/30
+Progress: 18/30
+Progress: 19/30
+Progress: 20/30
+Progress: 21/30
+Progress: 22/30
+Progress: 23/30
+Progress: 24/30
+Progress: 25/30
+Progress: 26/30
+Progress: 27/30
+Progress: 28/30budget exceeded
+
+Progress: 0/30
+Progress: 1/30
+Progress: 2/30
+Progress: 3/30
+Progress: 4/30
+Progress: 5/30
+Progress: 6/30
+Progress: 7/30
+Progress: 8/30
+Progress: 9/30
+Progress: 10/30
+Progress: 11/30
+Progress: 12/30
+Progress: 13/30
+Progress: 14/30
+Progress: 15/30
+Progress: 16/30
+Progress: 17/30
+Progress: 18/30
+Progress: 19/30
+Progress: 20/30
+Progress: 21/30",,,,,,,,,,,,,,,,,,,5,30,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,1369649.519055508,0.0
+MPMMine-P019M001I001S00034,True,"GECS timed out after 1200 seconds.
+
+Start:	 2026-11-29 19:17:38.009628 
+
+Set parameter Username
+Set parameter LicenseID to value 2858191
+Academic license - for non-commercial use only - expires 2027-08-28
+Set parameter LogToConsole to value 0
+
+Progress: 0/30
+Progress: 1/30
+Progress: 2/30
+Progress: 3/30
+Progress: 4/30
+Progress: 5/30
+Progress: 6/30
+Progress: 7/30
+Progress: 8/30
+Progress: 9/30
+Progress: 10/30
+Progress: 11/30
+Progress: 12/30
+Progress: 13/30
+Progress: 14/30
+Progress: 15/30
+Progress: 16/30
+Progress: 17/30
+Progress: 18/30
+Progress: 19/30
+Progress: 20/30
+Progress: 21/30
+Progress: 22/30
+Progress: 23/30
+Progress: 24/30
+Progress: 25/30
+Progress: 26/30
+Progress: 27/30
+Progress: 28/30
+Progress: 29/30
+Progress: 0/1
+Progress: 0/1
+Progress...rogress: 4/30
+Progress: 5/30
+Progress: 6/30
+Progress: 7/30
+Progress: 8/30
+Progress: 9/30
+Progress: 10/30
+Progress: 11/30
+Progress: 12/30
+Progress: 13/30
+Progress: 14/30
+Progress: 15/30
+Progress: 16/30
+Progress: 17/30
+Progress: 18/30
+Progress: 19/30
+Progress: 20/30
+Progress: 21/30
+Progress: 22/30
+Progress: 23/30
+Progress: 24/30
+Progress: 25/30
+Progress: 26/30
+Progress: 27/30
+Progress: 28/30budget exceeded
+
+Progress: 0/30
+Progress: 1/30
+Progress: 2/30
+Progress: 3/30
+Progress: 4/30
+Progress: 5/30
+Progress: 6/30
+Progress: 7/30
+Progress: 8/30
+Progress: 9/30
+Progress: 10/30
+Progress: 11/30
+Progress: 12/30
+Progress: 13/30
+Progress: 14/30
+Progress: 15/30
+Progress: 16/30
+Progress: 17/30
+Progress: 18/30
+Progress: 19/30
+Progress: 20/30
+Progress: 21/30",,,,,,,,,,,,,,,,,,,5,30,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,1369649.519055508,0.0
+MPMMine-P019M001I001S00079,True,"GECS timed out after 1200 seconds.
+
+Start:	 2026-11-29 19:17:38.009628 
+
+Set parameter Username
+Set parameter LicenseID to value 2858191
+Academic license - for non-commercial use only - expires 2027-08-28
+Set parameter LogToConsole to value 0
+
+Progress: 0/30
+Progress: 1/30
+Progress: 2/30
+Progress: 3/30
+Progress: 4/30
+Progress: 5/30
+Progress: 6/30
+Progress: 7/30
+Progress: 8/30
+Progress: 9/30
+Progress: 10/30
+Progress: 11/30
+Progress: 12/30
+Progress: 13/30
+Progress: 14/30
+Progress: 15/30
+Progress: 16/30
+Progress: 17/30
+Progress: 18/30
+Progress: 19/30
+Progress: 20/30
+Progress: 21/30
+Progress: 22/30
+Progress: 23/30
+Progress: 24/30
+Progress: 25/30
+Progress: 26/30
+Progress: 27/30
+Progress: 28/30
+Progress: 29/30
+Progress: 0/1
+Progress: 0/1
+Progress...rogress: 4/30
+Progress: 5/30
+Progress: 6/30
+Progress: 7/30
+Progress: 8/30
+Progress: 9/30
+Progress: 10/30
+Progress: 11/30
+Progress: 12/30
+Progress: 13/30
+Progress: 14/30
+Progress: 15/30
+Progress: 16/30
+Progress: 17/30
+Progress: 18/30
+Progress: 19/30
+Progress: 20/30
+Progress: 21/30
+Progress: 22/30
+Progress: 23/30
+Progress: 24/30
+Progress: 25/30
+Progress: 26/30
+Progress: 27/30
+Progress: 28/30budget exceeded
+
+Progress: 0/30
+Progress: 1/30
+Progress: 2/30
+Progress: 3/30
+Progress: 4/30
+Progress: 5/30
+Progress: 6/30
+Progress: 7/30
+Progress: 8/30
+Progress: 9/30
+Progress: 10/30
+Progress: 11/30
+Progress: 12/30
+Progress: 13/30
+Progress: 14/30
+Progress: 15/30
+Progress: 16/30
+Progress: 17/30
+Progress: 18/30
+Progress: 19/30
+Progress: 20/30
+Progress: 21/30",,,,,,,,,,,,,,,,,,,5,30,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,1369649.519055508,0.0
+MPMMine-P019M001I001S00044,True,"GECS timed out after 1200 seconds.
+
+Start:	 2026-11-29 19:17:38.009628 
+
+Set parameter Username
+Set parameter LicenseID to value 2858191
+Academic license - for non-commercial use only - expires 2027-08-28
+Set parameter LogToConsole to value 0
+
+Progress: 0/30
+Progress: 1/30
+Progress: 2/30
+Progress: 3/30
+Progress: 4/30
+Progress: 5/30
+Progress: 6/30
+Progress: 7/30
+Progress: 8/30
+Progress: 9/30
+Progress: 10/30
+Progress: 11/30
+Progress: 12/30
+Progress: 13/30
+Progress: 14/30
+Progress: 15/30
+Progress: 16/30
+Progress: 17/30
+Progress: 18/30
+Progress: 19/30
+Progress: 20/30
+Progress: 21/30
+Progress: 22/30
+Progress: 23/30
+Progress: 24/30
+Progress: 25/30
+Progress: 26/30
+Progress: 27/30
+Progress: 28/30
+Progress: 29/30
+Progress: 0/1
+Progress: 0/1
+Progress...rogress: 4/30
+Progress: 5/30
+Progress: 6/30
+Progress: 7/30
+Progress: 8/30
+Progress: 9/30
+Progress: 10/30
+Progress: 11/30
+Progress: 12/30
+Progress: 13/30
+Progress: 14/30
+Progress: 15/30
+Progress: 16/30
+Progress: 17/30
+Progress: 18/30
+Progress: 19/30
+Progress: 20/30
+Progress: 21/30
+Progress: 22/30
+Progress: 23/30
+Progress: 24/30
+Progress: 25/30
+Progress: 26/30
+Progress: 27/30
+Progress: 28/30budget exceeded
+
+Progress: 0/30
+Progress: 1/30
+Progress: 2/30
+Progress: 3/30
+Progress: 4/30
+Progress: 5/30
+Progress: 6/30
+Progress: 7/30
+Progress: 8/30
+Progress: 9/30
+Progress: 10/30
+Progress: 11/30
+Progress: 12/30
+Progress: 13/30
+Progress: 14/30
+Progress: 15/30
+Progress: 16/30
+Progress: 17/30
+Progress: 18/30
+Progress: 19/30
+Progress: 20/30
+Progress: 21/30",,,,,,,,,,,,,,,,,,,5,30,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,1369649.519055508,0.0
+MPMMine-P019M001I001S00068,True,"GECS timed out after 1200 seconds.
+
+Start:	 2026-11-29 19:17:38.009628 
+
+Set parameter Username
+Set parameter LicenseID to value 2858191
+Academic license - for non-commercial use only - expires 2027-08-28
+Set parameter LogToConsole to value 0
+
+Progress: 0/30
+Progress: 1/30
+Progress: 2/30
+Progress: 3/30
+Progress: 4/30
+Progress: 5/30
+Progress: 6/30
+Progress: 7/30
+Progress: 8/30
+Progress: 9/30
+Progress: 10/30
+Progress: 11/30
+Progress: 12/30
+Progress: 13/30
+Progress: 14/30
+Progress: 15/30
+Progress: 16/30
+Progress: 17/30
+Progress: 18/30
+Progress: 19/30
+Progress: 20/30
+Progress: 21/30
+Progress: 22/30
+Progress: 23/30
+Progress: 24/30
+Progress: 25/30
+Progress: 26/30
+Progress: 27/30
+Progress: 28/30
+Progress: 29/30
+Progress: 0/1
+Progress: 0/1
+Progress...rogress: 4/30
+Progress: 5/30
+Progress: 6/30
+Progress: 7/30
+Progress: 8/30
+Progress: 9/30
+Progress: 10/30
+Progress: 11/30
+Progress: 12/30
+Progress: 13/30
+Progress: 14/30
+Progress: 15/30
+Progress: 16/30
+Progress: 17/30
+Progress: 18/30
+Progress: 19/30
+Progress: 20/30
+Progress: 21/30
+Progress: 22/30
+Progress: 23/30
+Progress: 24/30
+Progress: 25/30
+Progress: 26/30
+Progress: 27/30
+Progress: 28/30budget exceeded
+
+Progress: 0/30
+Progress: 1/30
+Progress: 2/30
+Progress: 3/30
+Progress: 4/30
+Progress: 5/30
+Progress: 6/30
+Progress: 7/30
+Progress: 8/30
+Progress: 9/30
+Progress: 10/30
+Progress: 11/30
+Progress: 12/30
+Progress: 13/30
+Progress: 14/30
+Progress: 15/30
+Progress: 16/30
+Progress: 17/30
+Progress: 18/30
+Progress: 19/30
+Progress: 20/30
+Progress: 21/30",,,,,,,,,,,,,,,,,,,5,30,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,1369649.519055508,0.0
+MPMMine-P019M001I001S00067,True,"GECS timed out after 1200 seconds.
+
+Start:	 2026-11-29 19:17:38.009628 
+
+Set parameter Username
+Set parameter LicenseID to value 2858191
+Academic license - for non-commercial use only - expires 2027-08-28
+Set parameter LogToConsole to value 0
+
+Progress: 0/30
+Progress: 1/30
+Progress: 2/30
+Progress: 3/30
+Progress: 4/30
+Progress: 5/30
+Progress: 6/30
+Progress: 7/30
+Progress: 8/30
+Progress: 9/30
+Progress: 10/30
+Progress: 11/30
+Progress: 12/30
+Progress: 13/30
+Progress: 14/30
+Progress: 15/30
+Progress: 16/30
+Progress: 17/30
+Progress: 18/30
+Progress: 19/30
+Progress: 20/30
+Progress: 21/30
+Progress: 22/30
+Progress: 23/30
+Progress: 24/30
+Progress: 25/30
+Progress: 26/30
+Progress: 27/30
+Progress: 28/30
+Progress: 29/30
+Progress: 0/1
+Progress: 0/1
+Progress...rogress: 4/30
+Progress: 5/30
+Progress: 6/30
+Progress: 7/30
+Progress: 8/30
+Progress: 9/30
+Progress: 10/30
+Progress: 11/30
+Progress: 12/30
+Progress: 13/30
+Progress: 14/30
+Progress: 15/30
+Progress: 16/30
+Progress: 17/30
+Progress: 18/30
+Progress: 19/30
+Progress: 20/30
+Progress: 21/30
+Progress: 22/30
+Progress: 23/30
+Progress: 24/30
+Progress: 25/30
+Progress: 26/30
+Progress: 27/30
+Progress: 28/30budget exceeded
+
+Progress: 0/30
+Progress: 1/30
+Progress: 2/30
+Progress: 3/30
+Progress: 4/30
+Progress: 5/30
+Progress: 6/30
+Progress: 7/30
+Progress: 8/30
+Progress: 9/30
+Progress: 10/30
+Progress: 11/30
+Progress: 12/30
+Progress: 13/30
+Progress: 14/30
+Progress: 15/30
+Progress: 16/30
+Progress: 17/30
+Progress: 18/30
+Progress: 19/30
+Progress: 20/30
+Progress: 21/30",,,,,,,,,,,,,,,,,,,5,30,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,1369649.519055508,0.0
+MPMMine-P019M001I001S00010,True,"GECS timed out after 1200 seconds.
+
+Start:	 2026-11-29 19:17:38.009628 
+
+Set parameter Username
+Set parameter LicenseID to value 2858191
+Academic license - for non-commercial use only - expires 2027-08-28
+Set parameter LogToConsole to value 0
+
+Progress: 0/30
+Progress: 1/30
+Progress: 2/30
+Progress: 3/30
+Progress: 4/30
+Progress: 5/30
+Progress: 6/30
+Progress: 7/30
+Progress: 8/30
+Progress: 9/30
+Progress: 10/30
+Progress: 11/30
+Progress: 12/30
+Progress: 13/30
+Progress: 14/30
+Progress: 15/30
+Progress: 16/30
+Progress: 17/30
+Progress: 18/30
+Progress: 19/30
+Progress: 20/30
+Progress: 21/30
+Progress: 22/30
+Progress: 23/30
+Progress: 24/30
+Progress: 25/30
+Progress: 26/30
+Progress: 27/30
+Progress: 28/30
+Progress: 29/30
+Progress: 0/1
+Progress: 0/1
+Progress...rogress: 4/30
+Progress: 5/30
+Progress: 6/30
+Progress: 7/30
+Progress: 8/30
+Progress: 9/30
+Progress: 10/30
+Progress: 11/30
+Progress: 12/30
+Progress: 13/30
+Progress: 14/30
+Progress: 15/30
+Progress: 16/30
+Progress: 17/30
+Progress: 18/30
+Progress: 19/30
+Progress: 20/30
+Progress: 21/30
+Progress: 22/30
+Progress: 23/30
+Progress: 24/30
+Progress: 25/30
+Progress: 26/30
+Progress: 27/30
+Progress: 28/30budget exceeded
+
+Progress: 0/30
+Progress: 1/30
+Progress: 2/30
+Progress: 3/30
+Progress: 4/30
+Progress: 5/30
+Progress: 6/30
+Progress: 7/30
+Progress: 8/30
+Progress: 9/30
+Progress: 10/30
+Progress: 11/30
+Progress: 12/30
+Progress: 13/30
+Progress: 14/30
+Progress: 15/30
+Progress: 16/30
+Progress: 17/30
+Progress: 18/30
+Progress: 19/30
+Progress: 20/30
+Progress: 21/30",,,,,,,,,,,,,,,,,,,5,30,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,1369649.519055508,0.0
+MPMMine-P019M001I001S00025,True,"GECS timed out after 1200 seconds.
+
+Start:	 2026-11-29 19:17:38.009628 
+
+Set parameter Username
+Set parameter LicenseID to value 2858191
+Academic license - for non-commercial use only - expires 2027-08-28
+Set parameter LogToConsole to value 0
+
+Progress: 0/30
+Progress: 1/30
+Progress: 2/30
+Progress: 3/30
+Progress: 4/30
+Progress: 5/30
+Progress: 6/30
+Progress: 7/30
+Progress: 8/30
+Progress: 9/30
+Progress: 10/30
+Progress: 11/30
+Progress: 12/30
+Progress: 13/30
+Progress: 14/30
+Progress: 15/30
+Progress: 16/30
+Progress: 17/30
+Progress: 18/30
+Progress: 19/30
+Progress: 20/30
+Progress: 21/30
+Progress: 22/30
+Progress: 23/30
+Progress: 24/30
+Progress: 25/30
+Progress: 26/30
+Progress: 27/30
+Progress: 28/30
+Progress: 29/30
+Progress: 0/1
+Progress: 0/1
+Progress...rogress: 4/30
+Progress: 5/30
+Progress: 6/30
+Progress: 7/30
+Progress: 8/30
+Progress: 9/30
+Progress: 10/30
+Progress: 11/30
+Progress: 12/30
+Progress: 13/30
+Progress: 14/30
+Progress: 15/30
+Progress: 16/30
+Progress: 17/30
+Progress: 18/30
+Progress: 19/30
+Progress: 20/30
+Progress: 21/30
+Progress: 22/30
+Progress: 23/30
+Progress: 24/30
+Progress: 25/30
+Progress: 26/30
+Progress: 27/30
+Progress: 28/30budget exceeded
+
+Progress: 0/30
+Progress: 1/30
+Progress: 2/30
+Progress: 3/30
+Progress: 4/30
+Progress: 5/30
+Progress: 6/30
+Progress: 7/30
+Progress: 8/30
+Progress: 9/30
+Progress: 10/30
+Progress: 11/30
+Progress: 12/30
+Progress: 13/30
+Progress: 14/30
+Progress: 15/30
+Progress: 16/30
+Progress: 17/30
+Progress: 18/30
+Progress: 19/30
+Progress: 20/30
+Progress: 21/30",,,,,,,,,,,,,,,,,,,5,30,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,1369649.519055508,0.0
+MPMMine-P019M001I001S00042,True,"GECS timed out after 1200 seconds.
+
+Start:	 2026-11-29 19:17:38.009628 
+
+Set parameter Username
+Set parameter LicenseID to value 2858191
+Academic license - for non-commercial use only - expires 2027-08-28
+Set parameter LogToConsole to value 0
+
+Progress: 0/30
+Progress: 1/30
+Progress: 2/30
+Progress: 3/30
+Progress: 4/30
+Progress: 5/30
+Progress: 6/30
+Progress: 7/30
+Progress: 8/30
+Progress: 9/30
+Progress: 10/30
+Progress: 11/30
+Progress: 12/30
+Progress: 13/30
+Progress: 14/30
+Progress: 15/30
+Progress: 16/30
+Progress: 17/30
+Progress: 18/30
+Progress: 19/30
+Progress: 20/30
+Progress: 21/30
+Progress: 22/30
+Progress: 23/30
+Progress: 24/30
+Progress: 25/30
+Progress: 26/30
+Progress: 27/30
+Progress: 28/30
+Progress: 29/30
+Progress: 0/1
+Progress: 0/1
+Progress...rogress: 4/30
+Progress: 5/30
+Progress: 6/30
+Progress: 7/30
+Progress: 8/30
+Progress: 9/30
+Progress: 10/30
+Progress: 11/30
+Progress: 12/30
+Progress: 13/30
+Progress: 14/30
+Progress: 15/30
+Progress: 16/30
+Progress: 17/30
+Progress: 18/30
+Progress: 19/30
+Progress: 20/30
+Progress: 21/30
+Progress: 22/30
+Progress: 23/30
+Progress: 24/30
+Progress: 25/30
+Progress: 26/30
+Progress: 27/30
+Progress: 28/30budget exceeded
+
+Progress: 0/30
+Progress: 1/30
+Progress: 2/30
+Progress: 3/30
+Progress: 4/30
+Progress: 5/30
+Progress: 6/30
+Progress: 7/30
+Progress: 8/30
+Progress: 9/30
+Progress: 10/30
+Progress: 11/30
+Progress: 12/30
+Progress: 13/30
+Progress: 14/30
+Progress: 15/30
+Progress: 16/30
+Progress: 17/30
+Progress: 18/30
+Progress: 19/30
+Progress: 20/30
+Progress: 21/30",,,,,,,,,,,,,,,,,,,5,30,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,1369649.519055508,0.0
+MPMMine-P019M001I001N00003,False,"GECS timed out after 1200 seconds.
+
+Start:	 2026-11-29 19:17:38.009628 
+
+Set parameter Username
+Set parameter LicenseID to value 2858191
+Academic license - for non-commercial use only - expires 2027-08-28
+Set parameter LogToConsole to value 0
+
+Progress: 0/30
+Progress: 1/30
+Progress: 2/30
+Progress: 3/30
+Progress: 4/30
+Progress: 5/30
+Progress: 6/30
+Progress: 7/30
+Progress: 8/30
+Progress: 9/30
+Progress: 10/30
+Progress: 11/30
+Progress: 12/30
+Progress: 13/30
+Progress: 14/30
+Progress: 15/30
+Progress: 16/30
+Progress: 17/30
+Progress: 18/30
+Progress: 19/30
+Progress: 20/30
+Progress: 21/30
+Progress: 22/30
+Progress: 23/30
+Progress: 24/30
+Progress: 25/30
+Progress: 26/30
+Progress: 27/30
+Progress: 28/30
+Progress: 29/30
+Progress: 0/1
+Progress: 0/1
+Progress...rogress: 4/30
+Progress: 5/30
+Progress: 6/30
+Progress: 7/30
+Progress: 8/30
+Progress: 9/30
+Progress: 10/30
+Progress: 11/30
+Progress: 12/30
+Progress: 13/30
+Progress: 14/30
+Progress: 15/30
+Progress: 16/30
+Progress: 17/30
+Progress: 18/30
+Progress: 19/30
+Progress: 20/30
+Progress: 21/30
+Progress: 22/30
+Progress: 23/30
+Progress: 24/30
+Progress: 25/30
+Progress: 26/30
+Progress: 27/30
+Progress: 28/30budget exceeded
+
+Progress: 0/30
+Progress: 1/30
+Progress: 2/30
+Progress: 3/30
+Progress: 4/30
+Progress: 5/30
+Progress: 6/30
+Progress: 7/30
+Progress: 8/30
+Progress: 9/30
+Progress: 10/30
+Progress: 11/30
+Progress: 12/30
+Progress: 13/30
+Progress: 14/30
+Progress: 15/30
+Progress: 16/30
+Progress: 17/30
+Progress: 18/30
+Progress: 19/30
+Progress: 20/30
+Progress: 21/30",,,,,,,,,,,,,,,,,,,5,30,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,1369649.519055508,0.0
+MPMMine-P019M001I001N00017,False,"GECS timed out after 1200 seconds.
+
+Start:	 2026-11-29 19:17:38.009628 
+
+Set parameter Username
+Set parameter LicenseID to value 2858191
+Academic license - for non-commercial use only - expires 2027-08-28
+Set parameter LogToConsole to value 0
+
+Progress: 0/30
+Progress: 1/30
+Progress: 2/30
+Progress: 3/30
+Progress: 4/30
+Progress: 5/30
+Progress: 6/30
+Progress: 7/30
+Progress: 8/30
+Progress: 9/30
+Progress: 10/30
+Progress: 11/30
+Progress: 12/30
+Progress: 13/30
+Progress: 14/30
+Progress: 15/30
+Progress: 16/30
+Progress: 17/30
+Progress: 18/30
+Progress: 19/30
+Progress: 20/30
+Progress: 21/30
+Progress: 22/30
+Progress: 23/30
+Progress: 24/30
+Progress: 25/30
+Progress: 26/30
+Progress: 27/30
+Progress: 28/30
+Progress: 29/30
+Progress: 0/1
+Progress: 0/1
+Progress...rogress: 4/30
+Progress: 5/30
+Progress: 6/30
+Progress: 7/30
+Progress: 8/30
+Progress: 9/30
+Progress: 10/30
+Progress: 11/30
+Progress: 12/30
+Progress: 13/30
+Progress: 14/30
+Progress: 15/30
+Progress: 16/30
+Progress: 17/30
+Progress: 18/30
+Progress: 19/30
+Progress: 20/30
+Progress: 21/30
+Progress: 22/30
+Progress: 23/30
+Progress: 24/30
+Progress: 25/30
+Progress: 26/30
+Progress: 27/30
+Progress: 28/30budget exceeded
+
+Progress: 0/30
+Progress: 1/30
+Progress: 2/30
+Progress: 3/30
+Progress: 4/30
+Progress: 5/30
+Progress: 6/30
+Progress: 7/30
+Progress: 8/30
+Progress: 9/30
+Progress: 10/30
+Progress: 11/30
+Progress: 12/30
+Progress: 13/30
+Progress: 14/30
+Progress: 15/30
+Progress: 16/30
+Progress: 17/30
+Progress: 18/30
+Progress: 19/30
+Progress: 20/30
+Progress: 21/30",,,,,,,,,,,,,,,,,,,5,30,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,1369649.519055508,0.0
+MPMMine-P019M001I001N00020,False,"GECS timed out after 1200 seconds.
+
+Start:	 2026-11-29 19:17:38.009628 
+
+Set parameter Username
+Set parameter LicenseID to value 2858191
+Academic license - for non-commercial use only - expires 2027-08-28
+Set parameter LogToConsole to value 0
+
+Progress: 0/30
+Progress: 1/30
+Progress: 2/30
+Progress: 3/30
+Progress: 4/30
+Progress: 5/30
+Progress: 6/30
+Progress: 7/30
+Progress: 8/30
+Progress: 9/30
+Progress: 10/30
+Progress: 11/30
+Progress: 12/30
+Progress: 13/30
+Progress: 14/30
+Progress: 15/30
+Progress: 16/30
+Progress: 17/30
+Progress: 18/30
+Progress: 19/30
+Progress: 20/30
+Progress: 21/30
+Progress: 22/30
+Progress: 23/30
+Progress: 24/30
+Progress: 25/30
+Progress: 26/30
+Progress: 27/30
+Progress: 28/30
+Progress: 29/30
+Progress: 0/1
+Progress: 0/1
+Progress...rogress: 4/30
+Progress: 5/30
+Progress: 6/30
+Progress: 7/30
+Progress: 8/30
+Progress: 9/30
+Progress: 10/30
+Progress: 11/30
+Progress: 12/30
+Progress: 13/30
+Progress: 14/30
+Progress: 15/30
+Progress: 16/30
+Progress: 17/30
+Progress: 18/30
+Progress: 19/30
+Progress: 20/30
+Progress: 21/30
+Progress: 22/30
+Progress: 23/30
+Progress: 24/30
+Progress: 25/30
+Progress: 26/30
+Progress: 27/30
+Progress: 28/30budget exceeded
+
+Progress: 0/30
+Progress: 1/30
+Progress: 2/30
+Progress: 3/30
+Progress: 4/30
+Progress: 5/30
+Progress: 6/30
+Progress: 7/30
+Progress: 8/30
+Progress: 9/30
+Progress: 10/30
+Progress: 11/30
+Progress: 12/30
+Progress: 13/30
+Progress: 14/30
+Progress: 15/30
+Progress: 16/30
+Progress: 17/30
+Progress: 18/30
+Progress: 19/30
+Progress: 20/30
+Progress: 21/30",,,,,,,,,,,,,,,,,,,5,30,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,1369649.519055508,0.0
+MPMMine-P019M001I001N00001,False,"GECS timed out after 1200 seconds.
+
+Start:	 2026-11-29 19:17:38.009628 
+
+Set parameter Username
+Set parameter LicenseID to value 2858191
+Academic license - for non-commercial use only - expires 2027-08-28
+Set parameter LogToConsole to value 0
+
+Progress: 0/30
+Progress: 1/30
+Progress: 2/30
+Progress: 3/30
+Progress: 4/30
+Progress: 5/30
+Progress: 6/30
+Progress: 7/30
+Progress: 8/30
+Progress: 9/30
+Progress: 10/30
+Progress: 11/30
+Progress: 12/30
+Progress: 13/30
+Progress: 14/30
+Progress: 15/30
+Progress: 16/30
+Progress: 17/30
+Progress: 18/30
+Progress: 19/30
+Progress: 20/30
+Progress: 21/30
+Progress: 22/30
+Progress: 23/30
+Progress: 24/30
+Progress: 25/30
+Progress: 26/30
+Progress: 27/30
+Progress: 28/30
+Progress: 29/30
+Progress: 0/1
+Progress: 0/1
+Progress...rogress: 4/30
+Progress: 5/30
+Progress: 6/30
+Progress: 7/30
+Progress: 8/30
+Progress: 9/30
+Progress: 10/30
+Progress: 11/30
+Progress: 12/30
+Progress: 13/30
+Progress: 14/30
+Progress: 15/30
+Progress: 16/30
+Progress: 17/30
+Progress: 18/30
+Progress: 19/30
+Progress: 20/30
+Progress: 21/30
+Progress: 22/30
+Progress: 23/30
+Progress: 24/30
+Progress: 25/30
+Progress: 26/30
+Progress: 27/30
+Progress: 28/30budget exceeded
+
+Progress: 0/30
+Progress: 1/30
+Progress: 2/30
+Progress: 3/30
+Progress: 4/30
+Progress: 5/30
+Progress: 6/30
+Progress: 7/30
+Progress: 8/30
+Progress: 9/30
+Progress: 10/30
+Progress: 11/30
+Progress: 12/30
+Progress: 13/30
+Progress: 14/30
+Progress: 15/30
+Progress: 16/30
+Progress: 17/30
+Progress: 18/30
+Progress: 19/30
+Progress: 20/30
+Progress: 21/30",,,,,,,,,,,,,,,,,,,5,30,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,1369649.519055508,0.0
+MPMMine-P019M001I001N00008,False,"GECS timed out after 1200 seconds.
+
+Start:	 2026-11-29 19:17:38.009628 
+
+Set parameter Username
+Set parameter LicenseID to value 2858191
+Academic license - for non-commercial use only - expires 2027-08-28
+Set parameter LogToConsole to value 0
+
+Progress: 0/30
+Progress: 1/30
+Progress: 2/30
+Progress: 3/30
+Progress: 4/30
+Progress: 5/30
+Progress: 6/30
+Progress: 7/30
+Progress: 8/30
+Progress: 9/30
+Progress: 10/30
+Progress: 11/30
+Progress: 12/30
+Progress: 13/30
+Progress: 14/30
+Progress: 15/30
+Progress: 16/30
+Progress: 17/30
+Progress: 18/30
+Progress: 19/30
+Progress: 20/30
+Progress: 21/30
+Progress: 22/30
+Progress: 23/30
+Progress: 24/30
+Progress: 25/30
+Progress: 26/30
+Progress: 27/30
+Progress: 28/30
+Progress: 29/30
+Progress: 0/1
+Progress: 0/1
+Progress...rogress: 4/30
+Progress: 5/30
+Progress: 6/30
+Progress: 7/30
+Progress: 8/30
+Progress: 9/30
+Progress: 10/30
+Progress: 11/30
+Progress: 12/30
+Progress: 13/30
+Progress: 14/30
+Progress: 15/30
+Progress: 16/30
+Progress: 17/30
+Progress: 18/30
+Progress: 19/30
+Progress: 20/30
+Progress: 21/30
+Progress: 22/30
+Progress: 23/30
+Progress: 24/30
+Progress: 25/30
+Progress: 26/30
+Progress: 27/30
+Progress: 28/30budget exceeded
+
+Progress: 0/30
+Progress: 1/30
+Progress: 2/30
+Progress: 3/30
+Progress: 4/30
+Progress: 5/30
+Progress: 6/30
+Progress: 7/30
+Progress: 8/30
+Progress: 9/30
+Progress: 10/30
+Progress: 11/30
+Progress: 12/30
+Progress: 13/30
+Progress: 14/30
+Progress: 15/30
+Progress: 16/30
+Progress: 17/30
+Progress: 18/30
+Progress: 19/30
+Progress: 20/30
+Progress: 21/30",,,,,,,,,,,,,,,,,,,5,30,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,1369649.519055508,0.0
+MPMMine-P019M001I001N00004,False,"GECS timed out after 1200 seconds.
+
+Start:	 2026-11-29 19:17:38.009628 
+
+Set parameter Username
+Set parameter LicenseID to value 2858191
+Academic license - for non-commercial use only - expires 2027-08-28
+Set parameter LogToConsole to value 0
+
+Progress: 0/30
+Progress: 1/30
+Progress: 2/30
+Progress: 3/30
+Progress: 4/30
+Progress: 5/30
+Progress: 6/30
+Progress: 7/30
+Progress: 8/30
+Progress: 9/30
+Progress: 10/30
+Progress: 11/30
+Progress: 12/30
+Progress: 13/30
+Progress: 14/30
+Progress: 15/30
+Progress: 16/30
+Progress: 17/30
+Progress: 18/30
+Progress: 19/30
+Progress: 20/30
+Progress: 21/30
+Progress: 22/30
+Progress: 23/30
+Progress: 24/30
+Progress: 25/30
+Progress: 26/30
+Progress: 27/30
+Progress: 28/30
+Progress: 29/30
+Progress: 0/1
+Progress: 0/1
+Progress...rogress: 4/30
+Progress: 5/30
+Progress: 6/30
+Progress: 7/30
+Progress: 8/30
+Progress: 9/30
+Progress: 10/30
+Progress: 11/30
+Progress: 12/30
+Progress: 13/30
+Progress: 14/30
+Progress: 15/30
+Progress: 16/30
+Progress: 17/30
+Progress: 18/30
+Progress: 19/30
+Progress: 20/30
+Progress: 21/30
+Progress: 22/30
+Progress: 23/30
+Progress: 24/30
+Progress: 25/30
+Progress: 26/30
+Progress: 27/30
+Progress: 28/30budget exceeded
+
+Progress: 0/30
+Progress: 1/30
+Progress: 2/30
+Progress: 3/30
+Progress: 4/30
+Progress: 5/30
+Progress: 6/30
+Progress: 7/30
+Progress: 8/30
+Progress: 9/30
+Progress: 10/30
+Progress: 11/30
+Progress: 12/30
+Progress: 13/30
+Progress: 14/30
+Progress: 15/30
+Progress: 16/30
+Progress: 17/30
+Progress: 18/30
+Progress: 19/30
+Progress: 20/30
+Progress: 21/30",,,,,,,,,,,,,,,,,,,5,30,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,1369649.519055508,0.0
+MPMMine-P019M001I001N00026,False,"GECS timed out after 1200 seconds.
+
+Start:	 2026-11-29 19:17:38.009628 
+
+Set parameter Username
+Set parameter LicenseID to value 2858191
+Academic license - for non-commercial use only - expires 2027-08-28
+Set parameter LogToConsole to value 0
+
+Progress: 0/30
+Progress: 1/30
+Progress: 2/30
+Progress: 3/30
+Progress: 4/30
+Progress: 5/30
+Progress: 6/30
+Progress: 7/30
+Progress: 8/30
+Progress: 9/30
+Progress: 10/30
+Progress: 11/30
+Progress: 12/30
+Progress: 13/30
+Progress: 14/30
+Progress: 15/30
+Progress: 16/30
+Progress: 17/30
+Progress: 18/30
+Progress: 19/30
+Progress: 20/30
+Progress: 21/30
+Progress: 22/30
+Progress: 23/30
+Progress: 24/30
+Progress: 25/30
+Progress: 26/30
+Progress: 27/30
+Progress: 28/30
+Progress: 29/30
+Progress: 0/1
+Progress: 0/1
+Progress...rogress: 4/30
+Progress: 5/30
+Progress: 6/30
+Progress: 7/30
+Progress: 8/30
+Progress: 9/30
+Progress: 10/30
+Progress: 11/30
+Progress: 12/30
+Progress: 13/30
+Progress: 14/30
+Progress: 15/30
+Progress: 16/30
+Progress: 17/30
+Progress: 18/30
+Progress: 19/30
+Progress: 20/30
+Progress: 21/30
+Progress: 22/30
+Progress: 23/30
+Progress: 24/30
+Progress: 25/30
+Progress: 26/30
+Progress: 27/30
+Progress: 28/30budget exceeded
+
+Progress: 0/30
+Progress: 1/30
+Progress: 2/30
+Progress: 3/30
+Progress: 4/30
+Progress: 5/30
+Progress: 6/30
+Progress: 7/30
+Progress: 8/30
+Progress: 9/30
+Progress: 10/30
+Progress: 11/30
+Progress: 12/30
+Progress: 13/30
+Progress: 14/30
+Progress: 15/30
+Progress: 16/30
+Progress: 17/30
+Progress: 18/30
+Progress: 19/30
+Progress: 20/30
+Progress: 21/30",,,,,,,,,,,,,,,,,,,5,30,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,1369649.519055508,0.0

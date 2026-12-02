@@ -1,0 +1,11177 @@
+% GECS timed out after 1200 seconds.
+
+% Start:	 2026-11-29 18:49:15.576324 
+
+% Set parameter Username
+% Set parameter LicenseID to value 2858189
+% Academic license - for non-commercial use only - expires 2027-08-28
+% Set parameter LogToConsole to value 0
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/1
+% Progress: 0/1
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30Error in ZIMPL program. Exit code: -1.
+
+% The ZIMPL program transformed to py script exceeded the size limit. The file is 14MB large.
+
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+% Error in ZIMPL program. Exit code: -1.
+
+% The ZIMPL program transformed to py script exceeded the size limit. The file is 17MB large.
+% Error in ZIMPL program. Exit code: -1.
+
+% Error in ZIMPL program. Exit code: -1.
+
+% Error in ZIMPL program. Exit code: -1.
+
+% The ZIMPL program transformed to py script exceeded the size limit. The file is 16MB large.
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% ______
+
+%   GROUND_TRUTH_TEST_FITNESS : 	 0.999494
+%   GROUND_TRUTH_TRAINING_FITNESS : 	 0.07641707692307692
+%   GROUND_TRUTH_VALIDATION_FITNESS : 	 0.999494
+%   ave_fitness : 	 0.007466046047778869
+%   ave_genome_length : 	 35.255
+%   ave_tree_depth : 	 6.42
+%   ave_tree_nodes : 	 35.805
+%   ave_used_codons : 	 23.615
+%   best_fitness : 	 0.14742614814814814
+%   gen : 	 0
+%   invalids : 	 0
+%   max_genome_length : 	 114
+%   max_tree_depth : 	 8
+%   max_tree_nodes : 	 116
+%   max_used_codons : 	 76
+%   min_genome_length : 	 6
+%   min_tree_depth : 	 4
+%   min_tree_nodes : 	 6
+%   min_used_codons : 	 4
+%   runtime_error : 	 104
+%   time_adjust : 	 0
+%   time_taken : 	 252.41325736045837
+%   total_inds : 	 200
+%   total_time : 	 252.41325736045837
+%   unique_inds : 	 179
+%   unused_search : 	 10.5
+
+
+
+% Progress: 0/1
+% Progress: 0/1
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30Error in ZIMPL program. Exit code: -1.
+
+
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% ______
+
+%   GROUND_TRUTH_TEST_FITNESS : 	 0.999494
+%   GROUND_TRUTH_TRAINING_FITNESS : 	 0.07641707692307692
+%   GROUND_TRUTH_VALIDATION_FITNESS : 	 0.999494
+%   ave_fitness : 	 0.0036910873371537077
+%   ave_genome_length : 	 36.04
+%   ave_tree_depth : 	 7.0236220472440944
+%   ave_tree_nodes : 	 31.53543307086614
+%   ave_used_codons : 	 20.913385826771652
+%   best_fitness : 	 0.14742614814814814
+%   gen : 	 1
+%   invalids : 	 73
+%   max_genome_length : 	 111
+%   max_tree_depth : 	 12.0
+%   max_tree_nodes : 	 76.0
+%   max_used_codons : 	 50.0
+%   min_genome_length : 	 6
+%   min_tree_depth : 	 4.0
+%   min_tree_nodes : 	 6.0
+%   min_used_codons : 	 4.0
+%   runtime_error : 	 157
+%   time_adjust : 	 0
+%   time_taken : 	 86.01976108551025
+%   total_inds : 	 400
+%   total_time : 	 338.4330184459686
+%   unique_inds : 	 285
+%   unused_search : 	 28.75
+
+
+
+% Progress: 0/1
+% Progress: 0/1
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% ______
+
+%   GROUND_TRUTH_TEST_FITNESS : 	 0.999494
+%   GROUND_TRUTH_TRAINING_FITNESS : 	 0.07641707692307692
+%   GROUND_TRUTH_VALIDATION_FITNESS : 	 0.999494
+%   ave_fitness : 	 0.005469503961705752
+%   ave_genome_length : 	 41.63
+%   ave_tree_depth : 	 7.0
+%   ave_tree_nodes : 	 31.46794871794872
+%   ave_used_codons : 	 20.846153846153847
+%   best_fitness : 	 0.14742614814814814
+%   gen : 	 2
+%   invalids : 	 117
+%   max_genome_length : 	 122
+%   max_tree_depth : 	 12.0
+%   max_tree_nodes : 	 110.0
+%   max_used_codons : 	 72.0
+%   min_genome_length : 	 4
+%   min_tree_depth : 	 4.0
+%   min_tree_nodes : 	 6.0
+%   min_used_codons : 	 4.0
+%   runtime_error : 	 220
+%   time_adjust : 	 0
+%   time_taken : 	 84.65061545372009
+%   total_inds : 	 600
+%   total_time : 	 423.0836338996887
+%   unique_inds : 	 401
+%   unused_search : 	 33.16666666666667
+
+
+
+% Progress: 0/1
+% Progress: 0/1
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30Error in ZIMPL program. Exit code: -1.
+
+% Error in ZIMPL program. Exit code: -1.
+
+
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30Error in ZIMPL program. Exit code: -1.
+
+
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% ______
+
+%   GROUND_TRUTH_TEST_FITNESS : 	 0.999494
+%   GROUND_TRUTH_TRAINING_FITNESS : 	 0.07641707692307692
+%   GROUND_TRUTH_VALIDATION_FITNESS : 	 0.999494
+%   ave_fitness : 	 0.009595443210536458
+%   ave_genome_length : 	 48.425
+%   ave_tree_depth : 	 7.433526011560693
+%   ave_tree_nodes : 	 34.54913294797688
+%   ave_used_codons : 	 22.959537572254334
+%   best_fitness : 	 0.14760214814814815
+%   gen : 	 3
+%   invalids : 	 144
+%   max_genome_length : 	 119
+%   max_tree_depth : 	 12.0
+%   max_tree_nodes : 	 122.0
+%   max_used_codons : 	 79.0
+%   min_genome_length : 	 6
+%   min_tree_depth : 	 4.0
+%   min_tree_nodes : 	 6.0
+%   min_used_codons : 	 4.0
+%   runtime_error : 	 295
+%   time_adjust : 	 0
+%   time_taken : 	 155.3069679737091
+%   total_inds : 	 800
+%   total_time : 	 578.3906018733978
+%   unique_inds : 	 534
+%   unused_search : 	 33.25
+
+
+
+% Progress: 0/1
+% Progress: 0/1
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30Error in ZIMPL program. Exit code: -1.
+
+
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% ______
+
+%   GROUND_TRUTH_TEST_FITNESS : 	 0.999494
+%   GROUND_TRUTH_TRAINING_FITNESS : 	 0.07641707692307692
+%   GROUND_TRUTH_VALIDATION_FITNESS : 	 0.999494
+%   ave_fitness : 	 0.009496689427241469
+%   ave_genome_length : 	 47.245
+%   ave_tree_depth : 	 7.2631578947368425
+%   ave_tree_nodes : 	 32.26315789473684
+%   ave_used_codons : 	 21.43859649122807
+%   best_fitness : 	 0.14760214814814815
+%   gen : 	 4
+%   invalids : 	 173
+%   max_genome_length : 	 119
+%   max_tree_depth : 	 12.0
+%   max_tree_nodes : 	 100.0
+%   max_used_codons : 	 64.0
+%   min_genome_length : 	 5
+%   min_tree_depth : 	 4.0
+%   min_tree_nodes : 	 6.0
+%   min_used_codons : 	 4.0
+%   runtime_error : 	 361
+%   time_adjust : 	 0
+%   time_taken : 	 111.83379626274109
+%   total_inds : 	 1000
+%   total_time : 	 690.2243981361389
+%   unique_inds : 	 670
+%   unused_search : 	 33.0
+
+
+
+% Progress: 0/1
+% Progress: 0/1
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30Error in ZIMPL program. Exit code: -1.
+
+
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30Error in ZIMPL program. Exit code: -1.
+
+
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30Error in ZIMPL program. Exit code: -1.
+
+
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% ______
+
+%   GROUND_TRUTH_TEST_FITNESS : 	 0.999494
+%   GROUND_TRUTH_TRAINING_FITNESS : 	 0.07641707692307692
+%   GROUND_TRUTH_VALIDATION_FITNESS : 	 0.999494
+%   ave_fitness : 	 0.008768135151373648
+%   ave_genome_length : 	 46.63
+%   ave_tree_depth : 	 6.971098265895954
+%   ave_tree_nodes : 	 28.751445086705203
+%   ave_used_codons : 	 19.109826589595375
+%   best_fitness : 	 0.14760214814814815
+%   gen : 	 5
+%   invalids : 	 200
+%   max_genome_length : 	 133
+%   max_tree_depth : 	 11.0
+%   max_tree_nodes : 	 100.0
+%   max_used_codons : 	 65.0
+%   min_genome_length : 	 9
+%   min_tree_depth : 	 4.0
+%   min_tree_nodes : 	 6.0
+%   min_used_codons : 	 4.0
+%   runtime_error : 	 430
+%   time_adjust : 	 0
+%   time_taken : 	 151.24685716629028
+%   total_inds : 	 1200
+%   total_time : 	 841.4712553024292
+%   unique_inds : 	 795
+%   unused_search : 	 33.75
+
+
+
+% Progress: 0/1
+% Progress: 0/1
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30Error in ZIMPL program. Exit code: -1.
+
+
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30Error in ZIMPL program. Exit code: -1.
+
+
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30Error in ZIMPL program. Exit code: -1.
+
+
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% ______
+
+%   GROUND_TRUTH_TEST_FITNESS : 	 0.999494
+%   GROUND_TRUTH_TRAINING_FITNESS : 	 0.07641707692307692
+%   GROUND_TRUTH_VALIDATION_FITNESS : 	 0.999494
+%   ave_fitness : 	 0.012354844315750825
+%   ave_genome_length : 	 45.325
+%   ave_tree_depth : 	 6.858823529411764
+%   ave_tree_nodes : 	 28.388235294117646
+%   ave_used_codons : 	 18.929411764705883
+%   best_fitness : 	 0.14760214814814815
+%   gen : 	 6
+%   invalids : 	 230
+%   max_genome_length : 	 135
+%   max_tree_depth : 	 10.0
+%   max_tree_nodes : 	 75.0
+%   max_used_codons : 	 50.0
+%   min_genome_length : 	 6
+%   min_tree_depth : 	 4.0
+%   min_tree_nodes : 	 6.0
+%   min_used_codons : 	 4.0
+%   runtime_error : 	 481
+%   time_adjust : 	 0
+%   time_taken : 	 178.45498919487
+%   total_inds : 	 1400
+%   total_time : 	 1019.9262444972992
+%   unique_inds : 	 912
+%   unused_search : 	 34.85714285714285
+
+
+
+% Progress: 0/1
+% Progress: 0/1
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30Error in ZIMPL program. Exit code: -1.
+
+
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30Error in ZIMPL program. Exit code: -1.
+
+
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30
+% Progress: 2/30
+% Progress: 3/30
+% Progress: 4/30
+% Progress: 5/30
+% Progress: 6/30
+% Progress: 7/30
+% Progress: 8/30
+% Progress: 9/30
+% Progress: 10/30
+% Progress: 11/30
+% Progress: 12/30
+% Progress: 13/30
+% Progress: 14/30
+% Progress: 15/30
+% Progress: 16/30
+% Progress: 17/30
+% Progress: 18/30
+% Progress: 19/30
+% Progress: 20/30
+% Progress: 21/30
+% Progress: 22/30
+% Progress: 23/30
+% Progress: 24/30budget exceeded
+
+% Progress: 0/30
+% Progress: 1/30

@@ -1,0 +1,256 @@
+id,actual_class,algorithm_error,predicted_class,true_positive,false_positive,true_negative,false_negative,evaluation_error,used_params,unused_params,used_vars,unused_vars,CompressionRatio,parameter_count,variable_count,normalized_constraint_count,normalized_constraint_size,objective_count,JaccardIndex,solution_count,fold,train_solutions,train_non_solutions,hostname,cpu,mpmmine_dataset_version,mpmmine_library_version,minizinc_version,solver,solver_version,discovery_time,test_time
+MPMMine-P005M001I001S00008,True,,False,False,False,False,True,,['m'],[],['mark'],[],0.10334788937409024,1,1,3,71,0,0.3333333333333333,300.0,1,5,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,87.47378366510384,14.99642371200025
+MPMMine-P005M001I001S00005,True,,True,True,False,False,False,,['m'],[],['mark'],[],0.10334788937409024,1,1,3,71,0,0.3333333333333333,300.0,1,5,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,87.47378366510384,14.99642371200025
+MPMMine-P005M001I001N00030,False,,False,False,False,True,False,,['m'],[],['mark'],[],0.10334788937409024,1,1,3,71,0,0.3333333333333333,300.0,1,5,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,87.47378366510384,14.99642371200025
+MPMMine-P005M001I001N00021,False,,False,False,False,True,False,,['m'],[],['mark'],[],0.10334788937409024,1,1,3,71,0,0.3333333333333333,300.0,1,5,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,87.47378366510384,14.99642371200025
+MPMMine-P005M001I001N00022,False,,False,False,False,True,False,,['m'],[],['mark'],[],0.10334788937409024,1,1,3,71,0,0.3333333333333333,300.0,1,5,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,87.47378366510384,14.99642371200025
+MPMMine-P005M001I001N00072,False,,False,False,False,True,False,,['m'],[],['mark'],[],0.10334788937409024,1,1,3,71,0,0.3333333333333333,300.0,1,5,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,87.47378366510384,14.99642371200025
+MPMMine-P005M001I001N00015,False,,False,False,False,True,False,,['m'],[],['mark'],[],0.10334788937409024,1,1,3,71,0,0.3333333333333333,300.0,1,5,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,87.47378366510384,14.99642371200025
+MPMMine-P005M001I001N00002,False,,False,False,False,True,False,,['m'],[],['mark'],[],0.10334788937409024,1,1,3,71,0,0.3333333333333333,300.0,1,5,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,87.47378366510384,14.99642371200025
+MPMMine-P005M001I001N00065,False,,False,False,False,True,False,,['m'],[],['mark'],[],0.10334788937409024,1,1,3,71,0,0.3333333333333333,300.0,1,5,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,87.47378366510384,14.99642371200025
+MPMMine-P005M001I001N00024,False,,False,False,False,True,False,,['m'],[],['mark'],[],0.10334788937409024,1,1,3,71,0,0.3333333333333333,300.0,1,5,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,87.47378366510384,14.99642371200025
+MPMMine-P005M001I001N00053,False,,False,False,False,True,False,,['m'],[],['mark'],[],0.10334788937409024,1,1,3,71,0,0.3333333333333333,300.0,1,5,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,87.47378366510384,14.99642371200025
+MPMMine-P005M001I001N00069,False,,False,False,False,True,False,,['m'],[],['mark'],[],0.10334788937409024,1,1,3,71,0,0.3333333333333333,300.0,1,5,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,87.47378366510384,14.99642371200025
+MPMMine-P005M001I001N00061,False,,False,False,False,True,False,,['m'],[],['mark'],[],0.10334788937409024,1,1,3,71,0,0.3333333333333333,300.0,1,5,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,87.47378366510384,14.99642371200025
+MPMMine-P005M001I001N00044,False,,False,False,False,True,False,,['m'],[],['mark'],[],0.10334788937409024,1,1,3,71,0,0.3333333333333333,300.0,1,5,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,87.47378366510384,14.99642371200025
+MPMMine-P005M001I001N00052,False,,True,False,True,False,False,,['m'],[],['mark'],[],0.10334788937409024,1,1,3,71,0,0.3333333333333333,300.0,1,5,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,87.47378366510384,14.99642371200025
+MPMMine-P005M001I001N00003,False,,False,False,False,True,False,,['m'],[],['mark'],[],0.10334788937409024,1,1,3,71,0,0.3333333333333333,300.0,1,5,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,87.47378366510384,14.99642371200025
+MPMMine-P005M001I001N00038,False,,False,False,False,True,False,,['m'],[],['mark'],[],0.10334788937409024,1,1,3,71,0,0.3333333333333333,300.0,1,5,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,87.47378366510384,14.99642371200025
+MPMMine-P005M001I001S00007,True,,False,False,False,False,True,,['m'],[],['mark'],[],0.1375623663578047,1,1,3,193,0,0.5,130.0,2,5,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,73.98093180987053,14.835192419122905
+MPMMine-P005M001I001S00003,True,,True,True,False,False,False,,['m'],[],['mark'],[],0.1375623663578047,1,1,3,193,0,0.5,130.0,2,5,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,73.98093180987053,14.835192419122905
+MPMMine-P005M001I001N00028,False,,False,False,False,True,False,,['m'],[],['mark'],[],0.1375623663578047,1,1,3,193,0,0.5,130.0,2,5,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,73.98093180987053,14.835192419122905
+MPMMine-P005M001I001N00068,False,,False,False,False,True,False,,['m'],[],['mark'],[],0.1375623663578047,1,1,3,193,0,0.5,130.0,2,5,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,73.98093180987053,14.835192419122905
+MPMMine-P005M001I001N00001,False,,False,False,False,True,False,,['m'],[],['mark'],[],0.1375623663578047,1,1,3,193,0,0.5,130.0,2,5,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,73.98093180987053,14.835192419122905
+MPMMine-P005M001I001N00030,False,,False,False,False,True,False,,['m'],[],['mark'],[],0.1375623663578047,1,1,3,193,0,0.5,130.0,2,5,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,73.98093180987053,14.835192419122905
+MPMMine-P005M001I001N00073,False,,False,False,False,True,False,,['m'],[],['mark'],[],0.1375623663578047,1,1,3,193,0,0.5,130.0,2,5,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,73.98093180987053,14.835192419122905
+MPMMine-P005M001I001N00006,False,,False,False,False,True,False,,['m'],[],['mark'],[],0.1375623663578047,1,1,3,193,0,0.5,130.0,2,5,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,73.98093180987053,14.835192419122905
+MPMMine-P005M001I001N00057,False,,False,False,False,True,False,,['m'],[],['mark'],[],0.1375623663578047,1,1,3,193,0,0.5,130.0,2,5,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,73.98093180987053,14.835192419122905
+MPMMine-P005M001I001N00052,False,,False,False,False,True,False,,['m'],[],['mark'],[],0.1375623663578047,1,1,3,193,0,0.5,130.0,2,5,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,73.98093180987053,14.835192419122905
+MPMMine-P005M001I001N00044,False,,False,False,False,True,False,,['m'],[],['mark'],[],0.1375623663578047,1,1,3,193,0,0.5,130.0,2,5,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,73.98093180987053,14.835192419122905
+MPMMine-P005M001I001N00041,False,,False,False,False,True,False,,['m'],[],['mark'],[],0.1375623663578047,1,1,3,193,0,0.5,130.0,2,5,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,73.98093180987053,14.835192419122905
+MPMMine-P005M001I001N00062,False,,False,False,False,True,False,,['m'],[],['mark'],[],0.1375623663578047,1,1,3,193,0,0.5,130.0,2,5,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,73.98093180987053,14.835192419122905
+MPMMine-P005M001I001N00027,False,,False,False,False,True,False,,['m'],[],['mark'],[],0.1375623663578047,1,1,3,193,0,0.5,130.0,2,5,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,73.98093180987053,14.835192419122905
+MPMMine-P005M001I001N00013,False,,False,False,False,True,False,,['m'],[],['mark'],[],0.1375623663578047,1,1,3,193,0,0.5,130.0,2,5,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,73.98093180987053,14.835192419122905
+MPMMine-P005M001I001N00003,False,,False,False,False,True,False,,['m'],[],['mark'],[],0.1375623663578047,1,1,3,193,0,0.5,130.0,2,5,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,73.98093180987053,14.835192419122905
+MPMMine-P005M001I001N00069,False,,False,False,False,True,False,,['m'],[],['mark'],[],0.1375623663578047,1,1,3,193,0,0.5,130.0,2,5,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,73.98093180987053,14.835192419122905
+MPMMine-P005M001I001S00002,True,,False,False,False,False,True,,['m'],[],['mark'],[],0.14724354501046755,1,1,3,211,0,0.5,140.0,3,5,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,79.33016569586471,12.027257529087365
+MPMMine-P005M001I001S00004,True,,True,True,False,False,False,,['m'],[],['mark'],[],0.14724354501046755,1,1,3,211,0,0.5,140.0,3,5,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,79.33016569586471,12.027257529087365
+MPMMine-P005M001I001N00028,False,,False,False,False,True,False,,['m'],[],['mark'],[],0.14724354501046755,1,1,3,211,0,0.5,140.0,3,5,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,79.33016569586471,12.027257529087365
+MPMMine-P005M001I001N00030,False,,False,False,False,True,False,,['m'],[],['mark'],[],0.14724354501046755,1,1,3,211,0,0.5,140.0,3,5,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,79.33016569586471,12.027257529087365
+MPMMine-P005M001I001N00049,False,,False,False,False,True,False,,['m'],[],['mark'],[],0.14724354501046755,1,1,3,211,0,0.5,140.0,3,5,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,79.33016569586471,12.027257529087365
+MPMMine-P005M001I001N00061,False,,False,False,False,True,False,,['m'],[],['mark'],[],0.14724354501046755,1,1,3,211,0,0.5,140.0,3,5,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,79.33016569586471,12.027257529087365
+MPMMine-P005M001I001N00069,False,,False,False,False,True,False,,['m'],[],['mark'],[],0.14724354501046755,1,1,3,211,0,0.5,140.0,3,5,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,79.33016569586471,12.027257529087365
+MPMMine-P005M001I001N00019,False,,False,False,False,True,False,,['m'],[],['mark'],[],0.14724354501046755,1,1,3,211,0,0.5,140.0,3,5,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,79.33016569586471,12.027257529087365
+MPMMine-P005M001I001N00074,False,,False,False,False,True,False,,['m'],[],['mark'],[],0.14724354501046755,1,1,3,211,0,0.5,140.0,3,5,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,79.33016569586471,12.027257529087365
+MPMMine-P005M001I001N00035,False,,False,False,False,True,False,,['m'],[],['mark'],[],0.14724354501046755,1,1,3,211,0,0.5,140.0,3,5,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,79.33016569586471,12.027257529087365
+MPMMine-P005M001I001N00064,False,,False,False,False,True,False,,['m'],[],['mark'],[],0.14724354501046755,1,1,3,211,0,0.5,140.0,3,5,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,79.33016569586471,12.027257529087365
+MPMMine-P005M001I001N00004,False,,False,False,False,True,False,,['m'],[],['mark'],[],0.14724354501046755,1,1,3,211,0,0.5,140.0,3,5,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,79.33016569586471,12.027257529087365
+MPMMine-P005M001I001N00048,False,,False,False,False,True,False,,['m'],[],['mark'],[],0.14724354501046755,1,1,3,211,0,0.5,140.0,3,5,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,79.33016569586471,12.027257529087365
+MPMMine-P005M001I001N00017,False,,False,False,False,True,False,,['m'],[],['mark'],[],0.14724354501046755,1,1,3,211,0,0.5,140.0,3,5,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,79.33016569586471,12.027257529087365
+MPMMine-P005M001I001N00066,False,,False,False,False,True,False,,['m'],[],['mark'],[],0.14724354501046755,1,1,3,211,0,0.5,140.0,3,5,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,79.33016569586471,12.027257529087365
+MPMMine-P005M001I001N00044,False,,False,False,False,True,False,,['m'],[],['mark'],[],0.14724354501046755,1,1,3,211,0,0.5,140.0,3,5,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,79.33016569586471,12.027257529087365
+MPMMine-P005M001I001N00073,False,,False,False,False,True,False,,['m'],[],['mark'],[],0.14724354501046755,1,1,3,211,0,0.5,140.0,3,5,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,79.33016569586471,12.027257529087365
+MPMMine-P005M001I001S00007,True,,True,True,False,False,False,,['m'],[],['mark'],[],0.10613943808532779,1,1,3,102,0,0.5,300.0,4,5,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,86.0147767928429,14.98300265497528
+MPMMine-P005M001I001S00005,True,,True,True,False,False,False,,['m'],[],['mark'],[],0.10613943808532779,1,1,3,102,0,0.5,300.0,4,5,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,86.0147767928429,14.98300265497528
+MPMMine-P005M001I001N00034,False,,False,False,False,True,False,,['m'],[],['mark'],[],0.10613943808532779,1,1,3,102,0,0.5,300.0,4,5,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,86.0147767928429,14.98300265497528
+MPMMine-P005M001I001N00010,False,,False,False,False,True,False,,['m'],[],['mark'],[],0.10613943808532779,1,1,3,102,0,0.5,300.0,4,5,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,86.0147767928429,14.98300265497528
+MPMMine-P005M001I001N00069,False,,False,False,False,True,False,,['m'],[],['mark'],[],0.10613943808532779,1,1,3,102,0,0.5,300.0,4,5,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,86.0147767928429,14.98300265497528
+MPMMine-P005M001I001N00055,False,,False,False,False,True,False,,['m'],[],['mark'],[],0.10613943808532779,1,1,3,102,0,0.5,300.0,4,5,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,86.0147767928429,14.98300265497528
+MPMMine-P005M001I001N00001,False,,False,False,False,True,False,,['m'],[],['mark'],[],0.10613943808532779,1,1,3,102,0,0.5,300.0,4,5,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,86.0147767928429,14.98300265497528
+MPMMine-P005M001I001N00016,False,,True,False,True,False,False,,['m'],[],['mark'],[],0.10613943808532779,1,1,3,102,0,0.5,300.0,4,5,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,86.0147767928429,14.98300265497528
+MPMMine-P005M001I001N00049,False,,False,False,False,True,False,,['m'],[],['mark'],[],0.10613943808532779,1,1,3,102,0,0.5,300.0,4,5,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,86.0147767928429,14.98300265497528
+MPMMine-P005M001I001N00004,False,,False,False,False,True,False,,['m'],[],['mark'],[],0.10613943808532779,1,1,3,102,0,0.5,300.0,4,5,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,86.0147767928429,14.98300265497528
+MPMMine-P005M001I001N00052,False,,True,False,True,False,False,,['m'],[],['mark'],[],0.10613943808532779,1,1,3,102,0,0.5,300.0,4,5,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,86.0147767928429,14.98300265497528
+MPMMine-P005M001I001N00066,False,,False,False,False,True,False,,['m'],[],['mark'],[],0.10613943808532779,1,1,3,102,0,0.5,300.0,4,5,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,86.0147767928429,14.98300265497528
+MPMMine-P005M001I001N00058,False,,False,False,False,True,False,,['m'],[],['mark'],[],0.10613943808532779,1,1,3,102,0,0.5,300.0,4,5,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,86.0147767928429,14.98300265497528
+MPMMine-P005M001I001N00002,False,,False,False,False,True,False,,['m'],[],['mark'],[],0.10613943808532779,1,1,3,102,0,0.5,300.0,4,5,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,86.0147767928429,14.98300265497528
+MPMMine-P005M001I001N00024,False,,False,False,False,True,False,,['m'],[],['mark'],[],0.10613943808532779,1,1,3,102,0,0.5,300.0,4,5,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,86.0147767928429,14.98300265497528
+MPMMine-P005M001I001N00028,False,,False,False,False,True,False,,['m'],[],['mark'],[],0.10613943808532779,1,1,3,102,0,0.5,300.0,4,5,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,86.0147767928429,14.98300265497528
+MPMMine-P005M001I001N00019,False,,False,False,False,True,False,,['m'],[],['mark'],[],0.10613943808532779,1,1,3,102,0,0.5,300.0,4,5,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,86.0147767928429,14.98300265497528
+MPMMine-P005M001I001S00005,True,,True,True,False,False,False,,['m'],[],['mark'],[],0.1308411214953271,1,1,3,168,0,0.5,110.0,5,5,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,106.88997686305083,12.03138383408077
+MPMMine-P005M001I001S00003,True,,False,False,False,False,True,,['m'],[],['mark'],[],0.1308411214953271,1,1,3,168,0,0.5,110.0,5,5,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,106.88997686305083,12.03138383408077
+MPMMine-P005M001I001N00058,False,,False,False,False,True,False,,['m'],[],['mark'],[],0.1308411214953271,1,1,3,168,0,0.5,110.0,5,5,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,106.88997686305083,12.03138383408077
+MPMMine-P005M001I001N00053,False,,False,False,False,True,False,,['m'],[],['mark'],[],0.1308411214953271,1,1,3,168,0,0.5,110.0,5,5,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,106.88997686305083,12.03138383408077
+MPMMine-P005M001I001N00003,False,,False,False,False,True,False,,['m'],[],['mark'],[],0.1308411214953271,1,1,3,168,0,0.5,110.0,5,5,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,106.88997686305083,12.03138383408077
+MPMMine-P005M001I001N00025,False,,False,False,False,True,False,,['m'],[],['mark'],[],0.1308411214953271,1,1,3,168,0,0.5,110.0,5,5,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,106.88997686305083,12.03138383408077
+MPMMine-P005M001I001N00033,False,,False,False,False,True,False,,['m'],[],['mark'],[],0.1308411214953271,1,1,3,168,0,0.5,110.0,5,5,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,106.88997686305083,12.03138383408077
+MPMMine-P005M001I001N00039,False,,False,False,False,True,False,,['m'],[],['mark'],[],0.1308411214953271,1,1,3,168,0,0.5,110.0,5,5,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,106.88997686305083,12.03138383408077
+MPMMine-P005M001I001N00056,False,,False,False,False,True,False,,['m'],[],['mark'],[],0.1308411214953271,1,1,3,168,0,0.5,110.0,5,5,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,106.88997686305083,12.03138383408077
+MPMMine-P005M001I001N00072,False,,False,False,False,True,False,,['m'],[],['mark'],[],0.1308411214953271,1,1,3,168,0,0.5,110.0,5,5,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,106.88997686305083,12.03138383408077
+MPMMine-P005M001I001N00063,False,,False,False,False,True,False,,['m'],[],['mark'],[],0.1308411214953271,1,1,3,168,0,0.5,110.0,5,5,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,106.88997686305083,12.03138383408077
+MPMMine-P005M001I001N00006,False,,False,False,False,True,False,,['m'],[],['mark'],[],0.1308411214953271,1,1,3,168,0,0.5,110.0,5,5,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,106.88997686305083,12.03138383408077
+MPMMine-P005M001I001N00038,False,,False,False,False,True,False,,['m'],[],['mark'],[],0.1308411214953271,1,1,3,168,0,0.5,110.0,5,5,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,106.88997686305083,12.03138383408077
+MPMMine-P005M001I001N00020,False,,False,False,False,True,False,,['m'],[],['mark'],[],0.1308411214953271,1,1,3,168,0,0.5,110.0,5,5,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,106.88997686305083,12.03138383408077
+MPMMine-P005M001I001N00061,False,,False,False,False,True,False,,['m'],[],['mark'],[],0.1308411214953271,1,1,3,168,0,0.5,110.0,5,5,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,106.88997686305083,12.03138383408077
+MPMMine-P005M001I001N00062,False,,False,False,False,True,False,,['m'],[],['mark'],[],0.1308411214953271,1,1,3,168,0,0.5,110.0,5,5,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,106.88997686305083,12.03138383408077
+MPMMine-P005M001I001N00001,False,,False,False,False,True,False,,['m'],[],['mark'],[],0.1308411214953271,1,1,3,168,0,0.5,110.0,5,5,0,obl1,AMD EPYC 7702 64-Core Processor,0.2.0.20261012,0.2.0.20260826,"MiniZinc to FlatZinc converter, version 2.10.0, build 2699451462
+Copyright (C) 2014-2026 Monash University, NICTA, Data61
+",Gurobi,13.0.2,106.88997686305083,12.03138383408077
