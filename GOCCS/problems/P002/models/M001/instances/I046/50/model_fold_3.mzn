@@ -1,58 +1,58 @@
-% Solving problem input_P002M001I046_50_3_3819626
-% ﻿﻿  1 Setting up...
+% Solving problem input_P002M001I046_50_3_3688884
+% ﻿  1 Setting up...
 % ﻿﻿  1 Executing...
-% ﻿﻿  1 Gen=  1 Pop.best= 50.0000 Pop.avg=  47.949 Best= 50.0000
+% ﻿﻿﻿  1 Gen=  1 Pop.best= 50.0000 Pop.avg=  47.949 Best= 50.0000
 % ﻿  1 Gen=  2 Pop.best= 50.0000 Pop.avg=  49.958 Best= 50.0000
-% ﻿﻿﻿  1 Gen=  3 Pop.best= 50.0000 Pop.avg= 49.9435 Best= 50.0000
-% ﻿  1 Gen=  4 Pop.best= 50.0000 Pop.avg=  49.954 Best= 50.0000
-% ﻿﻿﻿  1 Gen=  5 Pop.best= 50.0000 Pop.avg= 49.9495 Best= 50.0000
+% ﻿﻿  1 Gen=  3 Pop.best= 50.0000 Pop.avg= 49.9435 Best= 50.0000
+% ﻿﻿﻿  1 Gen=  4 Pop.best= 50.0000 Pop.avg=  49.954 Best= 50.0000
+% ﻿﻿  1 Gen=  5 Pop.best= 50.0000 Pop.avg= 49.9495 Best= 50.0000
 % ﻿  1 Gen=  6 Pop.best= 52.0000 Pop.avg=   49.95 Best= 52.0000
-% ﻿﻿  1 Gen=  7 Pop.best= 52.0000 Pop.avg= 49.9475 Best= 52.0000
-% ﻿﻿  1 Gen=  8 Pop.best= 52.0000 Pop.avg= 49.9475 Best= 52.0000
+% ﻿﻿﻿  1 Gen=  7 Pop.best= 52.0000 Pop.avg= 49.9475 Best= 52.0000
+% ﻿  1 Gen=  8 Pop.best= 52.0000 Pop.avg= 49.9475 Best= 52.0000
 % ﻿﻿  1 Gen=  9 Pop.best= 52.0000 Pop.avg= 49.9985 Best= 52.0000
 % ﻿﻿  1 Gen= 10 Pop.best= 54.0000 Pop.avg=  50.001 Best= 54.0000
-% ﻿﻿﻿  1 Gen= 11 Pop.best= 54.0000 Pop.avg=  50.003 Best= 54.0000
-% ﻿  1 Gen= 12 Pop.best= 54.0000 Pop.avg=  50.003 Best= 54.0000
+% ﻿﻿  1 Gen= 11 Pop.best= 54.0000 Pop.avg=  50.003 Best= 54.0000
+% ﻿﻿  1 Gen= 12 Pop.best= 54.0000 Pop.avg=  50.003 Best= 54.0000
 % ﻿﻿  1 Gen= 13 Pop.best= 54.0000 Pop.avg=  50.003 Best= 54.0000
-% ﻿﻿  1 Gen= 14 Pop.best= 54.0000 Pop.avg= 50.0025 Best= 54.0000
-% ﻿﻿﻿  1 Gen= 15 Pop.best= 54.0000 Pop.avg= 50.0055 Best= 54.0000
-% ﻿  1 Gen= 16 Pop.best= 54.0000 Pop.avg=  50.009 Best= 54.0000
-% ﻿﻿  1 Gen= 17 Pop.best= 54.0000 Pop.avg= 49.9985 Best= 54.0000
-% ﻿﻿﻿  1 Gen= 18 Pop.best= 54.0000 Pop.avg=  49.988 Best= 54.0000
-% ﻿  1 Gen= 19 Pop.best= 54.0000 Pop.avg=  50.004 Best= 54.0000
-% ﻿﻿  1 Gen= 20 Pop.best= 54.0000 Pop.avg= 50.0025 Best= 54.0000
+% ﻿﻿﻿  1 Gen= 14 Pop.best= 54.0000 Pop.avg= 50.0025 Best= 54.0000
+% ﻿  1 Gen= 15 Pop.best= 54.0000 Pop.avg= 50.0055 Best= 54.0000
+% ﻿﻿﻿  1 Gen= 16 Pop.best= 54.0000 Pop.avg=  50.009 Best= 54.0000
+% ﻿  1 Gen= 17 Pop.best= 54.0000 Pop.avg= 49.9985 Best= 54.0000
+% ﻿﻿  1 Gen= 18 Pop.best= 54.0000 Pop.avg=  49.988 Best= 54.0000
+% ﻿﻿﻿  1 Gen= 19 Pop.best= 54.0000 Pop.avg=  50.004 Best= 54.0000
+% ﻿  1 Gen= 20 Pop.best= 54.0000 Pop.avg= 50.0025 Best= 54.0000
 % ﻿﻿﻿  1 Gen= 21 Pop.best= 59.0000 Pop.avg=  50.026 Best= 59.0000
-% ﻿﻿  1 Gen= 22 Pop.best= 59.0000 Pop.avg= 50.0435 Best= 59.0000
-% ﻿  1 Gen= 23 Pop.best= 63.0000 Pop.avg= 50.0775 Best= 63.0000
-% ﻿﻿  1 Gen= 24 Pop.best= 63.0000 Pop.avg=   50.13 Best= 63.0000
-% ﻿﻿  1 Gen= 25 Pop.best= 63.0000 Pop.avg=  50.155 Best= 63.0000
+% ﻿  1 Gen= 22 Pop.best= 59.0000 Pop.avg= 50.0435 Best= 59.0000
+% ﻿﻿  1 Gen= 23 Pop.best= 63.0000 Pop.avg= 50.0775 Best= 63.0000
+% ﻿﻿﻿  1 Gen= 24 Pop.best= 63.0000 Pop.avg=   50.13 Best= 63.0000
+% ﻿  1 Gen= 25 Pop.best= 63.0000 Pop.avg=  50.155 Best= 63.0000
 % ﻿﻿﻿  1 Gen= 26 Pop.best= 63.0000 Pop.avg= 50.2385 Best= 63.0000
 % ﻿  1 Gen= 27 Pop.best= 68.0000 Pop.avg= 50.4645 Best= 68.0000
 % ﻿﻿  1 Gen= 28 Pop.best= 68.0000 Pop.avg=  50.881 Best= 68.0000
-% ﻿﻿﻿  1 Gen= 29 Pop.best= 71.0000 Pop.avg=  51.208 Best= 71.0000
-% ﻿  1 Gen= 30 Pop.best= 71.0000 Pop.avg= 51.7655 Best= 71.0000
+% ﻿﻿  1 Gen= 29 Pop.best= 71.0000 Pop.avg=  51.208 Best= 71.0000
+% ﻿﻿﻿  1 Gen= 30 Pop.best= 71.0000 Pop.avg= 51.7655 Best= 71.0000
 % ﻿﻿  1 Gen= 31 Pop.best= 74.0000 Pop.avg= 52.8485 Best= 74.0000
-% ﻿﻿  1 Gen= 32 Pop.best= 79.0000 Pop.avg= 53.4095 Best= 79.0000
+% ﻿  1 Gen= 32 Pop.best= 79.0000 Pop.avg= 53.4095 Best= 79.0000
 % ﻿﻿  1 Gen= 33 Pop.best= 81.0000 Pop.avg= 56.5065 Best= 81.0000
 % ﻿﻿﻿  1 Gen= 34 Pop.best= 84.0000 Pop.avg=  58.892 Best= 84.0000
-% ﻿﻿  1 Gen= 35 Pop.best= 84.0000 Pop.avg=  58.074 Best= 84.0000
-% ﻿﻿  1 Gen= 36 Pop.best= 84.0000 Pop.avg=  61.493 Best= 84.0000
-% ﻿  1 Gen= 37 Pop.best= 84.0000 Pop.avg= 66.8065 Best= 84.0000
-% ﻿﻿﻿  1 Gen= 38 Pop.best= 84.0000 Pop.avg=  72.084 Best= 84.0000
-% ﻿﻿  1 Gen= 39 Pop.best= 86.0000 Pop.avg= 77.7985 Best= 86.0000
-% ﻿  1 Gen= 40 Pop.best= 86.0000 Pop.avg=  80.605 Best= 86.0000
-% ﻿﻿  1 Gen= 41 Pop.best= 86.0000 Pop.avg=  81.469 Best= 86.0000
-% ﻿﻿﻿  1 Gen= 42 Pop.best= 86.0000 Pop.avg= 81.8645 Best= 86.0000
-% ﻿﻿  1 Gen= 43 Pop.best= 88.0000 Pop.avg= 82.3735 Best= 88.0000
-% ﻿  1 Gen= 44 Pop.best= 88.0000 Pop.avg=  82.668 Best= 88.0000
+% ﻿  1 Gen= 35 Pop.best= 84.0000 Pop.avg=  58.074 Best= 84.0000
+% ﻿﻿﻿  1 Gen= 36 Pop.best= 84.0000 Pop.avg=  61.493 Best= 84.0000
+% ﻿﻿  1 Gen= 37 Pop.best= 84.0000 Pop.avg= 66.8065 Best= 84.0000
+% ﻿﻿  1 Gen= 38 Pop.best= 84.0000 Pop.avg=  72.084 Best= 84.0000
+% ﻿  1 Gen= 39 Pop.best= 86.0000 Pop.avg= 77.7985 Best= 86.0000
+% ﻿﻿  1 Gen= 40 Pop.best= 86.0000 Pop.avg=  80.605 Best= 86.0000
+% ﻿﻿﻿  1 Gen= 41 Pop.best= 86.0000 Pop.avg=  81.469 Best= 86.0000
+% ﻿﻿  1 Gen= 42 Pop.best= 86.0000 Pop.avg= 81.8645 Best= 86.0000
+% ﻿  1 Gen= 43 Pop.best= 88.0000 Pop.avg= 82.3735 Best= 88.0000
+% ﻿﻿  1 Gen= 44 Pop.best= 88.0000 Pop.avg=  82.668 Best= 88.0000
 % ﻿﻿  1 Gen= 45 Pop.best= 88.0000 Pop.avg= 82.9335 Best= 88.0000
 % ﻿﻿  1 Gen= 46 Pop.best= 91.0000 Pop.avg=  83.211 Best= 91.0000
-% ﻿﻿  1 Gen= 47 Pop.best= 91.0000 Pop.avg=  83.273 Best= 91.0000
-% ﻿﻿﻿  1 Gen= 48 Pop.best= 91.0000 Pop.avg=  83.774 Best= 91.0000
-% ﻿  1 Gen= 49 Pop.best= 91.0000 Pop.avg=  84.799 Best= 91.0000
-% ﻿﻿﻿  1 Gen= 50 Pop.best= 91.0000 Pop.avg= 85.6665 Best= 91.0000
-% ﻿  1 Best solution:
-%   1  Time: 00:01:00.9205580 Fitness: 91.0000
+% ﻿﻿﻿  1 Gen= 47 Pop.best= 91.0000 Pop.avg=  83.273 Best= 91.0000
+% ﻿  1 Gen= 48 Pop.best= 91.0000 Pop.avg=  83.774 Best= 91.0000
+% ﻿﻿  1 Gen= 49 Pop.best= 91.0000 Pop.avg=  84.799 Best= 91.0000
+% ﻿﻿  1 Gen= 50 Pop.best= 91.0000 Pop.avg= 85.6665 Best= 91.0000
+% ﻿﻿﻿  1 Best solution:
+%   1  Time: 00:00:56.9729162 Fitness: 91.0000
 %   1  Variables
 %   1 	setupᐨ5ᐨ111 in [0, 1]
 %   1 	setupᐨ5ᐨ129 in [0, 1]
@@ -81,8 +81,8 @@
 %   1 	(-1.149205005 * (setupᐨ5ᐨ107 + setupᐨ3ᐨ178)) >= ((setupᐨ3ᐨ97 + -2.293267607) + setupᐨ3ᐨ97)
 %   1 	((setupᐨ1ᐨ101 + setupᐨ3ᐨ167) + setupᐨ4ᐨ142) <= ((setupᐨ5ᐨ58 + setupᐨ2ᐨ113) + (1.273362736 * ((setupᐨ2ᐨ63 + slotᐨ58) + (-0.776401624 * setupᐨ1ᐨ35))))
 %   1 end
-% ﻿
-% Synthesized model in 60.9s:
+
+% Synthesized model in 57.0s:
 % Variables
 % 	setup?1?101	in[0, 1];
 % 	setup?1?103	in[0, 1];
